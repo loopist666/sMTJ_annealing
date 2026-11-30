@@ -1,0 +1,17 @@
+split,run,model,nll_per_interval
+train,3205,shifted_geometric,2.049526597567006
+train,3205,discrete_truncated_gamma,2.0304497548595517
+train,3206,shifted_geometric,2.0500889163451292
+train,3206,discrete_truncated_gamma,2.032141964247829
+train,3207,shifted_geometric,2.0860309432252904
+train,3207,discrete_truncated_gamma,2.061753619070662
+train,3217,shifted_geometric,2.143118536202242
+train,3217,discrete_truncated_gamma,2.143319705692556
+validation,3208,shifted_geometric,2.007326682419383
+validation,3208,discrete_truncated_gamma,1.9966352091184698
+validation,3218,shifted_geometric,2.1080840254763604
+validation,3218,discrete_truncated_gamma,2.0929484601783708
+test,3209,shifted_geometric,2.121135713055388
+test,3209,discrete_truncated_gamma,2.127845893030104
+test,3219,shifted_geometric,2.3674241588220233
+test,3219,discrete_truncated_gamma,2.385940977069263

@@ -1,0 +1,228 @@
+[
+  {
+    "run": 1,
+    "passed": true,
+    "longest_symbol_run": 7,
+    "apt_max_count": 115,
+    "occupancy_max_deviation": 0.14831531036168133,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 40,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": []
+  },
+  {
+    "run": 2,
+    "passed": false,
+    "longest_symbol_run": 9,
+    "apt_max_count": 129,
+    "occupancy_max_deviation": 0.25769031036168133,
+    "occupancy_failed_windows": 16,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 2559,
+      "value": 0.15808093536168133
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.15808093536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.16784656036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.16589343536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.17956531036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.18151843536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.18347156036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.16589343536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.18347156036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.20886218536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.21862781036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.22839343536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.24206531036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.25769031036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.23229968536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.22253406036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.18151843536168133
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "passed": false,
+    "longest_symbol_run": 4,
+    "apt_max_count": 145,
+    "occupancy_max_deviation": 0.15808093536168133,
+    "occupancy_failed_windows": 1,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 3071,
+      "value": 0.15808093536168133
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.15808093536168133
+      }
+    ]
+  },
+  {
+    "run": 4,
+    "passed": false,
+    "longest_symbol_run": 5,
+    "apt_max_count": 118,
+    "occupancy_max_deviation": 0.23034656036168133,
+    "occupancy_failed_windows": 6,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 2175,
+      "value": 0.17175281036168133
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.17175281036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.20300281036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.23034656036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.20886218536168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.17956531036168133
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.16003406036168133
+      }
+    ]
+  },
+  {
+    "run": 5,
+    "passed": true,
+    "longest_symbol_run": 7,
+    "apt_max_count": 104,
+    "occupancy_max_deviation": 0.11706531036168133,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": []
+  },
+  {
+    "run": 6,
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 120,
+    "occupancy_max_deviation": 0.09948718536168133,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": []
+  },
+  {
+    "run": 7,
+    "passed": true,
+    "longest_symbol_run": 7,
+    "apt_max_count": 89,
+    "occupancy_max_deviation": 0.12682711693548387,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": []
+  },
+  {
+    "run": 8,
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 116,
+    "occupancy_max_deviation": 0.10949718963831867,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": []
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "energy_updates_and_best_spins_checked": true,
+  "exact_optima_used_only_for_scoring": true,
+  "fresh_problem_seeds_disjoint_from_previous_benchmark": true,
+  "config_hash_unchanged": true,
+  "selected_overall": "amplitude_restart",
+  "selected_measured": "amplitude_restart",
+  "elapsed_s": 33.86167862545699
+}

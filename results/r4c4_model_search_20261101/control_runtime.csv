@@ -1,0 +1,6 @@
+method,median_s,repeats
+stagnation_greedy,0.021729750093072653,7
+hybrid_restart_unconditional,0.02181287482380867,7
+hybrid_restart_shuffled,0.06454491708427668,7
+hybrid_restart_surrogate,0.0414082920178771,7
+hybrid_restart_ar,0.024582124780863523,7

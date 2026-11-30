@@ -1,0 +1,12 @@
+method,median_read_only_tts99_s,median_read_only_ets99_set_J,zero_hit_problems,problems
+best_fixed,2944.0,79.83190263028155,2,288
+cycle_fixed,2944.0,79.83190263028155,2,288
+cycle_select_by_scale,2304.0,43.470759873825955,0,288
+gain_fixed,2944.0,49.42310015233943,6,288
+gain_select_by_context,2176.0,37.115743611357175,0,288
+gain_select_by_scale,2176.0,37.115743611357175,0,288
+prepared_fixed,2944.0,147.930813306883,2,288
+prepared_select_by_scale,1792.0,71.54477428533869,0,288
+select_by_context,1792.0,51.4541489984951,0,288
+select_by_family,2944.0,79.83190263028155,2,288
+select_by_scale,1792.0,51.4541489984951,0,288

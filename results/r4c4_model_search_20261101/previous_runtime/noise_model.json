@@ -1,0 +1,26 @@
+{
+  "active": {
+    "run": 3217,
+    "sigma_uA": 257.263848134054,
+    "mean_residual_uA": 39.73568263852586,
+    "phi": 0.905035759734466,
+    "tau_AR1_s": 0.35837519932441875,
+    "empirical_lag1": 0.9050364012132706,
+    "excess_kurtosis": 9.364424082180632,
+    "innovation_sigma_uA": 109.43770510491468
+  },
+  "quiet": {
+    "run": 3212,
+    "sigma_uA": 9.821644161223253,
+    "mean_residual_uA": 12.67664493298988,
+    "phi": 0.9490248731120895,
+    "tau_AR1_s": 0.6834630545814506,
+    "empirical_lag1": 0.9520200811271636,
+    "excess_kurtosis": 4.41913195938574,
+    "innovation_sigma_uA": 2.9967189635378833
+  },
+  "normalization_sigma_uA": 257.263848134054,
+  "quiet_to_active_sigma": 0.038177319636863355,
+  "read_dt_s": 0.03575897216799717,
+  "scope": "Fits only the +1.5/-1.5 V prepared -1 V branches using calibration records; not a global magnetization model."
+}

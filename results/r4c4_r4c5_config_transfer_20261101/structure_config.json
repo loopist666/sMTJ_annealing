@@ -1,0 +1,25 @@
+{
+  "scope": "Secondary design after primary scale results, frozen before new structural graphs. Previously inspected physical records reused.",
+  "densities": [
+    0.15,
+    0.5,
+    1.0
+  ],
+  "field_ratios": [
+    0.0,
+    0.3,
+    1.0,
+    3.0
+  ],
+  "energy_scale": 0.1,
+  "train_per_context": 6,
+  "test_per_context": 12,
+  "train_seed": 7110100,
+  "test_seed": 8110100,
+  "n": 20,
+  "steps": 512,
+  "global_gain": 1.0,
+  "train_starts": 32,
+  "test_starts": 64,
+  "definition": "Sparse Gaussian signed couplings; h_i = ratio * sqrt(sum_j J_ij^2) * Normal(0,1). Normalize J,h together by median RMS local field; multiply by fixed 0.1."
+}

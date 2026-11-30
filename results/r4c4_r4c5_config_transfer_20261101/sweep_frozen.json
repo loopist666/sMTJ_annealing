@@ -1,0 +1,123 @@
+{
+  "global_gain": 1,
+  "fixed": "bias_-0.5",
+  "scale_selector": [
+    {
+      "energy_scale": 1.0,
+      "method": "bias_-2"
+    },
+    {
+      "energy_scale": 0.3,
+      "method": "bias_-0.75"
+    },
+    {
+      "energy_scale": 3.0,
+      "method": "bias_-2"
+    },
+    {
+      "energy_scale": 0.1,
+      "method": "bias_-0.75"
+    },
+    {
+      "energy_scale": 0.01,
+      "method": "bias_-0.5"
+    },
+    {
+      "energy_scale": 0.03,
+      "method": "bias_-0.5"
+    }
+  ],
+  "context_selector": [
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 3.0,
+      "method": "bias_-2"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 1.0,
+      "method": "bias_-2"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 1.0,
+      "method": "bias_-1.75"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.3,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.3,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 3.0,
+      "method": "bias_-1.75"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.1,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 1.0,
+      "method": "bias_-2"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.3,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.1,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 3.0,
+      "method": "bias_-2"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.1,
+      "method": "bias_-0.75"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.01,
+      "method": "bias_-0.5"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.01,
+      "method": "bias_-0.5"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.03,
+      "method": "bias_-0.5"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.03,
+      "method": "bias_-0.5"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.01,
+      "method": "bias_-0.5"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.03,
+      "method": "bias_-0.5"
+    }
+  ],
+  "scope": "Secondary single-record voltage study; temporal validation 170-300 s and test 380-510 s. Existing primary optimization test instances reused. No independent voltage-setting repetitions."
+}

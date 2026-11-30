@@ -1,0 +1,131 @@
+{
+  "passed": false,
+  "longest_symbol_run": 9,
+  "apt_max_count": 140,
+  "occupancy_max_deviation": 0.25769031036168133,
+  "occupancy_failed_windows": 23,
+  "occupancy_complete_windows": 488,
+  "apt_trailing_samples": 504,
+  "first_alarm": {
+    "test": "occupancy",
+    "index": 5631,
+    "value": 0.15808093536168133
+  },
+  "alarms": [
+    {
+      "test": "occupancy",
+      "index": 5631,
+      "value": 0.15808093536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 5695,
+      "value": 0.16979968536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 5759,
+      "value": 0.16589343536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 5823,
+      "value": 0.17956531036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 5887,
+      "value": 0.17956531036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 5951,
+      "value": 0.18151843536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6015,
+      "value": 0.16589343536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6079,
+      "value": 0.18542468536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6143,
+      "value": 0.21081531036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6207,
+      "value": 0.21667468536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6271,
+      "value": 0.22839343536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6335,
+      "value": 0.24206531036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6399,
+      "value": 0.25769031036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6463,
+      "value": 0.23229968536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6527,
+      "value": 0.22253406036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 6591,
+      "value": 0.17956531036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 10239,
+      "value": 0.15612781036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13439,
+      "value": 0.17565906036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13503,
+      "value": 0.20690906036168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13567,
+      "value": 0.22839343536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13631,
+      "value": 0.20495593536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13695,
+      "value": 0.18151843536168133
+    },
+    {
+      "test": "occupancy",
+      "index": 13759,
+      "value": 0.16003406036168133
+    }
+  ]
+}

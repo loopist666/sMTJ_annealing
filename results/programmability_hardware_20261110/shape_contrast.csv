@@ -1,0 +1,4 @@
+quiet,active,normalized_increment_KS,interpretation
+Run3212,Run3217,0.27064083457526084,descriptive shape distance; no iid p-value on correlated samples
+Run3213,Run3218,0.32429210134128167,descriptive shape distance; no iid p-value on correlated samples
+Run3214,Run3219,0.2774962742175857,descriptive shape distance; no iid p-value on correlated samples

@@ -1,0 +1,10 @@
+{
+  "raw_workbooks_unchanged": true,
+  "raw_records": 104,
+  "common_sigma_matches_lookup": true,
+  "probability_matches_prior_frozen_replay": true,
+  "arithmetic_grid_size": 25,
+  "arithmetic_pairing": "no shifts or shuffling",
+  "covariance_identity_verified": true,
+  "hardware_connected": false
+}

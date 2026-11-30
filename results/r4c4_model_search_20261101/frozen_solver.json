@@ -1,0 +1,65 @@
+{
+  "parameters": {
+    "greedy": {},
+    "restart": {
+      "period": 64
+    },
+    "sa": {
+      "end": 0.1,
+      "power": 2,
+      "start": 1
+    },
+    "amplitude": {
+      "gain": 1
+    },
+    "jump_amplitude": {
+      "gain": 1
+    },
+    "event_only": {
+      "gain": 1
+    },
+    "event_rate": {
+      "gain": 0.5,
+      "tau": 0.25
+    },
+    "multistate": {
+      "gain": 1,
+      "states": 5
+    },
+    "hybrid": {
+      "gain": 1,
+      "weight": 0.75
+    },
+    "hybrid_adaptive": {
+      "gain": 0.5,
+      "weight": 0.5
+    },
+    "hybrid_restart": {
+      "gain": 0.25,
+      "period": 64
+    },
+    "amplitude_restart": {
+      "gain": 1,
+      "period": 128
+    },
+    "software_cooling": {
+      "gain": 4,
+      "power": 2
+    },
+    "physical_switch": {
+      "fraction": 0.75,
+      "gain": 1
+    },
+    "synthetic_selected": {
+      "gain": 0.5
+    },
+    "synthetic_ar": {
+      "gain": 0.5
+    }
+  },
+  "selected_overall": "amplitude_restart",
+  "selected_measured_source": "amplitude_restart",
+  "selected_source_model": "hybrid_3",
+  "config_sha256": "cc58de62276fef15aa8379fca73014319ac46d75a379cd3024c5d70d2627d893",
+  "selection": "Validation traces + newly generated training problems only; frozen before generating new test problems."
+}

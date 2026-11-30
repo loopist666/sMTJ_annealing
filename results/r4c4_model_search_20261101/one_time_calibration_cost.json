@@ -1,0 +1,22 @@
+{
+  "training_long_records": [
+    3205,
+    3206,
+    3207,
+    3217,
+    3199,
+    3200,
+    3212
+  ],
+  "preparation_records": [
+    3197,
+    3203,
+    3210,
+    3215
+  ],
+  "training_sampled_seconds": 1024.985570240767,
+  "preparation_sampled_seconds": 71.49366289749737,
+  "training_set_voltage_integral_J": 41.47364395394816,
+  "preparation_set_voltage_integral_J": 11.972287214263073,
+  "note": "Bookkeeping of sampled intervals used in calibration, not a minimal calibration protocol. Two preparations were compliance-limited; actual device energy unavailable. Excludes unrecorded intervals and intervening measurements."
+}

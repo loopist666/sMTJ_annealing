@@ -1,0 +1,33 @@
+{
+  "status": "Secondary attribution controls after main results; physical data are reused.",
+  "added": [
+    "stagnation_greedy",
+    "hybrid_restart_unconditional",
+    "hybrid_restart_shuffled",
+    "hybrid_restart_surrogate",
+    "hybrid_restart_ar"
+  ],
+  "controls": "Remove event gate, shuffle only restart gate preserving counts, replace complete source by fitted hybrid or Gaussian AR, and greedy stagnation restart.",
+  "confirmation_sizes": {
+    "20": 24,
+    "24": 12
+  },
+  "instances_per_family": {
+    "20": 8,
+    "24": 4
+  },
+  "software_starts": 48,
+  "seed_base": 3150100,
+  "source_pairs": [
+    [
+      3209,
+      3214
+    ],
+    [
+      3219,
+      3214
+    ]
+  ],
+  "steps": 2048,
+  "selection": "Validation traces + original training problems; frozen before generating confirmation problems."
+}

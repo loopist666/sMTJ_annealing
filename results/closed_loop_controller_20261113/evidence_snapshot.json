@@ -1,0 +1,69 @@
+{
+  "created": "2026-11-13",
+  "new_physical_measurements": false,
+  "metrics": [
+    {
+      "source_group": "main",
+      "method": "best_fixed",
+      "success_percent": 21.90212673611111,
+      "trials": 18432
+    },
+    {
+      "source_group": "main",
+      "method": "select_by_scale",
+      "success_percent": 32.01497395833333,
+      "trials": 18432
+    },
+    {
+      "source_group": "gain",
+      "method": "fixed_mode_analytic_gain",
+      "success_percent": 37.36979166666667,
+      "trials": 18432
+    },
+    {
+      "source_group": "main",
+      "method": "stagnation_restart",
+      "success_percent": 39.32291666666667,
+      "trials": 18432
+    },
+    {
+      "source_group": "structure",
+      "method": "select_by_structure",
+      "success_percent": 58.322482638888886,
+      "trials": 9216
+    },
+    {
+      "source_group": "structure",
+      "method": "best_fixed",
+      "success_percent": 65.16927083333334,
+      "trials": 9216
+    }
+  ],
+  "provenance": {
+    "main": {
+      "path": "results/r4c4_r4c5_config_transfer_20261101/policy_summary.csv",
+      "sha256": "f9c4ed05a1c4d699dc1727588495a5b82cead3221be95922ca1cba51e9c817e8"
+    },
+    "gain": {
+      "path": "results/r4c4_r4c5_config_transfer_20261101/analytic_gain_summary.csv",
+      "sha256": "c9a1124c9d25c098e2184c5c9e9769546e373b4290c8e17614fb2ae6d8bc82b2"
+    },
+    "structure": {
+      "path": "results/r4c4_r4c5_config_transfer_20261101/structure_summary.csv",
+      "sha256": "3f339c6753e12f72adb5fff964e34f5399a67a3851748c837c142f46156ddfd6"
+    },
+    "readout": {
+      "path": "results/programmability_hardware_20261110/report_zh.md",
+      "sha256": "99ee19a098b62cda5ef3c4f7c8ef41e613d5e801912d0cb3a29a1b32711daed0"
+    },
+    "history": {
+      "path": "results/bench_readout_20261112/report_zh.md",
+      "sha256": "753befa8f4c71a69468e888d577d69253cf0fbda329130eb4d7aafe17df1391b"
+    },
+    "identity": {
+      "path": "DEVICE_IDENTITY.md",
+      "sha256": "1a7a271eff0f89bfa1e2641e1e01da470c2df1bd36663ea923478cf8a6d76bf7"
+    }
+  },
+  "note": "Existing offline replay metrics only; trials are software starts, not independent physical preparations."
+}

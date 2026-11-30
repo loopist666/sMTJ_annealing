@@ -1,0 +1,317 @@
+{
+  "global_gain": 1,
+  "best_fixed": "cycle_positive",
+  "scale_selector": [
+    {
+      "energy_scale": 0.03,
+      "method": "cycle_positive"
+    },
+    {
+      "energy_scale": 0.01,
+      "method": "prepared_quiet"
+    },
+    {
+      "energy_scale": 0.1,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 0.3,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 1.0,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 3.0,
+      "method": "cycle_negative"
+    }
+  ],
+  "context_selector": [
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.03,
+      "method": "cycle_positive"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.01,
+      "method": "prepared_quiet"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.03,
+      "method": "cycle_positive"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.3,
+      "method": "prepared_active"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.1,
+      "method": "prepared_active"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.01,
+      "method": "prepared_quiet"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.1,
+      "method": "prepared_active"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.3,
+      "method": "prepared_active"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.03,
+      "method": "cycle_positive"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 1.0,
+      "method": "prepared_active"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.1,
+      "method": "prepared_active"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.01,
+      "method": "prepared_quiet"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 1.0,
+      "method": "prepared_active"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.3,
+      "method": "prepared_active"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 3.0,
+      "method": "cycle_negative"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 3.0,
+      "method": "cycle_negative"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 1.0,
+      "method": "prepared_active"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 3.0,
+      "method": "cycle_negative"
+    }
+  ],
+  "family_selector": [
+    {
+      "family": "dense_glass",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "weighted_maxcut",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "sparse_glass",
+      "method": "cycle_positive"
+    }
+  ],
+  "prepared_fixed": "prepared_quiet",
+  "prepared_scale_selector": [
+    {
+      "energy_scale": 0.01,
+      "method": "prepared_quiet"
+    },
+    {
+      "energy_scale": 0.1,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 0.3,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 0.03,
+      "method": "prepared_quiet"
+    },
+    {
+      "energy_scale": 1.0,
+      "method": "prepared_active"
+    },
+    {
+      "energy_scale": 3.0,
+      "method": "prepared_active"
+    }
+  ],
+  "cycle_fixed": "cycle_positive",
+  "cycle_scale_selector": [
+    {
+      "energy_scale": 0.03,
+      "method": "cycle_positive"
+    },
+    {
+      "energy_scale": 0.1,
+      "method": "cycle_negative"
+    },
+    {
+      "energy_scale": 0.3,
+      "method": "cycle_negative"
+    },
+    {
+      "energy_scale": 0.01,
+      "method": "cycle_positive"
+    },
+    {
+      "energy_scale": 1.0,
+      "method": "cycle_negative"
+    },
+    {
+      "energy_scale": 3.0,
+      "method": "cycle_negative"
+    }
+  ],
+  "config_sha256": "04785b97910803304dfb219db0d0512f679de0cff92e4d5840ee97106623bea2",
+  "selection": "Validation sources and training instances only; test instances generated after this file is written.",
+  "gain_fixed": "gain_0.25",
+  "gain_scale_selector": [
+    {
+      "energy_scale": 0.1,
+      "method": "gain_1"
+    },
+    {
+      "energy_scale": 1.0,
+      "method": "gain_4"
+    },
+    {
+      "energy_scale": 0.3,
+      "method": "gain_4"
+    },
+    {
+      "energy_scale": 0.03,
+      "method": "gain_0.25"
+    },
+    {
+      "energy_scale": 0.01,
+      "method": "gain_0.0625"
+    },
+    {
+      "energy_scale": 3.0,
+      "method": "gain_16"
+    }
+  ],
+  "gain_context_selector": [
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.01,
+      "method": "gain_0.0625"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 3.0,
+      "method": "gain_16"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.1,
+      "method": "gain_1"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.03,
+      "method": "gain_0.25"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 1.0,
+      "method": "gain_4"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 1.0,
+      "method": "gain_4"
+    },
+    {
+      "family": "dense_glass",
+      "energy_scale": 0.3,
+      "method": "gain_4"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.3,
+      "method": "gain_1"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 3.0,
+      "method": "gain_16"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.1,
+      "method": "gain_1"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.03,
+      "method": "gain_0.25"
+    },
+    {
+      "family": "weighted_maxcut",
+      "energy_scale": 0.01,
+      "method": "gain_0.0625"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.3,
+      "method": "gain_4"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.01,
+      "method": "gain_0.0625"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.03,
+      "method": "gain_0.25"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 1.0,
+      "method": "gain_16"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 0.1,
+      "method": "gain_1"
+    },
+    {
+      "family": "sparse_glass",
+      "energy_scale": 3.0,
+      "method": "gain_64"
+    }
+  ],
+  "sa": {
+    "start": 1.0,
+    "endratio": 0.1,
+    "gap": 0.03988519811555741,
+    "success": 0.36082175925925924
+  }
+}

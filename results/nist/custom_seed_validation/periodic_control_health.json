@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "longest_symbol_run": 1,
+  "apt_max_count": 64,
+  "occupancy_max_deviation": 0.006720430107526876,
+  "occupancy_failed_windows": 0,
+  "occupancy_complete_windows": 488,
+  "apt_trailing_samples": 504,
+  "first_alarm": null,
+  "alarms": []
+}

@@ -1,0 +1,8986 @@
+[
+  {
+    "run": 14,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 263,
+    "apt_max_count": 473,
+    "occupancy_max_deviation": 0.8193359375,
+    "occupancy_failed_windows": 35,
+    "occupancy_complete_windows": 41,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 895,
+      "value": 0.1689453125
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.1689453125
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.2431640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.2978515625
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.3330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.4443359375
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.5537109375
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.5986328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.6240234375
+      },
+      {
+        "test": "RCT",
+        "index": 1391,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.6416015625
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.6767578125
+      },
+      {
+        "test": "RCT",
+        "index": 1492,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 1500,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.7158203125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.7451171875
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.7373046875
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.7216796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.7490234375
+      },
+      {
+        "test": "RCT",
+        "index": 1820,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.7607421875
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.7705078125
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.7705078125
+      },
+      {
+        "test": "APT",
+        "index": 1984,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 1992,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.7724609375
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.7705078125
+      },
+      {
+        "test": "RCT",
+        "index": 2172,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.7705078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.7822265625
+      },
+      {
+        "test": "RCT",
+        "index": 2271,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.7822265625
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.7724609375
+      },
+      {
+        "test": "RCT",
+        "index": 2378,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.7724609375
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.7724609375
+      },
+      {
+        "test": "APT",
+        "index": 2496,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 2522,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.7724609375
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.7978515625
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8095703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8193359375
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8037109375
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.7255859375
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.6513671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.6201171875
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.5771484375
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 15,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 16,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 17,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 18,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 19,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 20,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 21,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4068,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8466796875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 22,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 23,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 24,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 25,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 591,
+    "apt_max_count": 507,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 313,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 401,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 415,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 463,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8349609375
+      },
+      {
+        "test": "RCT",
+        "index": 560,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8310546875
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8291015625
+      },
+      {
+        "test": "RCT",
+        "index": 686,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8330078125
+      },
+      {
+        "test": "APT",
+        "index": 926,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8427734375
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "RCT",
+        "index": 1278,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8369140625
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8271484375
+      },
+      {
+        "test": "APT",
+        "index": 1444,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 1445,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8212890625
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8076171875
+      },
+      {
+        "test": "RCT",
+        "index": 1807,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8076171875
+      },
+      {
+        "test": "RCT",
+        "index": 1880,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8173828125
+      },
+      {
+        "test": "APT",
+        "index": 1966,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8056640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.7919921875
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.7880859375
+      },
+      {
+        "test": "RCT",
+        "index": 2116,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.7685546875
+      },
+      {
+        "test": "RCT",
+        "index": 2225,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.7685546875
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.7841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.7939453125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.7939453125
+      },
+      {
+        "test": "APT",
+        "index": 2472,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8056640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8193359375
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8232421875
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8427734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8271484375
+      },
+      {
+        "test": "RCT",
+        "index": 2849,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.7939453125
+      },
+      {
+        "test": "RCT",
+        "index": 2935,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.7802734375
+      },
+      {
+        "test": "APT",
+        "index": 3004,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.7802734375
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.7802734375
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.7763671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.7646484375
+      },
+      {
+        "test": "RCT",
+        "index": 3244,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.7666015625
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.7744140625
+      },
+      {
+        "test": "RCT",
+        "index": 3345,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8076171875
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8134765625
+      },
+      {
+        "test": "APT",
+        "index": 3500,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 3503,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8115234375
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8095703125
+      },
+      {
+        "test": "RCT",
+        "index": 3591,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8134765625
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8369140625
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8212890625
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8017578125
+      },
+      {
+        "test": "APT",
+        "index": 4019,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.7880859375
+      },
+      {
+        "test": "RCT",
+        "index": 4082,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.7841796875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 26,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 72,
+    "apt_max_count": 206,
+    "occupancy_max_deviation": 0.4892578125,
+    "occupancy_failed_windows": 29,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 511,
+      "value": 0.3916015625
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.3916015625
+      },
+      {
+        "test": "RCT",
+        "index": 568,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.4501953125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.4873046875
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.4677734375
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.4404296875
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.4189453125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.4150390625
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.4443359375
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.4404296875
+      },
+      {
+        "test": "RCT",
+        "index": 1057,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.4287109375
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.3974609375
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.4560546875
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.4892578125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.4814453125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.4306640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.3447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.2509765625
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.1552734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.1689453125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.2216796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.3173828125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.3720703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.3818359375
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.3876953125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.3330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.2958984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.2509765625
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.1865234375
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.1650390625
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 27,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 2138,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8369140625
+      },
+      {
+        "test": "APT",
+        "index": 1952,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8330078125
+      },
+      {
+        "test": "RCT",
+        "index": 1998,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8330078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8447265625
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 28,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 29,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 4096,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 409,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1945,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2457,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 2969,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3481,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 3993,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8486328125
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 30,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 1260,
+    "apt_max_count": 512,
+    "occupancy_max_deviation": 0.8486328125,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 211,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 357,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 421,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 434,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8291015625
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8466796875
+      },
+      {
+        "test": "APT",
+        "index": 921,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8486328125
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8466796875
+      },
+      {
+        "test": "RCT",
+        "index": 1695,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.8447265625
+      },
+      {
+        "test": "RCT",
+        "index": 1770,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.8408203125
+      },
+      {
+        "test": "RCT",
+        "index": 1819,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.8369140625
+      },
+      {
+        "test": "RCT",
+        "index": 1905,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.8310546875
+      },
+      {
+        "test": "APT",
+        "index": 1958,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.8212890625
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.7978515625
+      },
+      {
+        "test": "RCT",
+        "index": 2087,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.7958984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.7939453125
+      },
+      {
+        "test": "RCT",
+        "index": 2205,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.7919921875
+      },
+      {
+        "test": "RCT",
+        "index": 2254,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.7958984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.7998046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.8017578125
+      },
+      {
+        "test": "APT",
+        "index": 2468,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.7841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.7939453125
+      },
+      {
+        "test": "RCT",
+        "index": 2578,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.7958984375
+      },
+      {
+        "test": "RCT",
+        "index": 2685,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.7978515625
+      },
+      {
+        "test": "RCT",
+        "index": 2737,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.7998046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.7998046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.7998046875
+      },
+      {
+        "test": "RCT",
+        "index": 2928,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8017578125
+      },
+      {
+        "test": "APT",
+        "index": 2972,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8291015625
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8388671875
+      },
+      {
+        "test": "RCT",
+        "index": 3110,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8388671875
+      },
+      {
+        "test": "RCT",
+        "index": 3185,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8427734375
+      },
+      {
+        "test": "APT",
+        "index": 3482,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8427734375
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8486328125
+      },
+      {
+        "test": "RCT",
+        "index": 3768,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8466796875
+      },
+      {
+        "test": "APT",
+        "index": 3994,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8466796875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 31,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 541,
+    "apt_max_count": 510,
+    "occupancy_max_deviation": 0.8466796875,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 40,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 40,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 147,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 203,
+        "value": 41
+      },
+      {
+        "test": "RCT",
+        "index": 398,
+        "value": 41
+      },
+      {
+        "test": "APT",
+        "index": 424,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.8193359375
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.8173828125
+      },
+      {
+        "test": "RCT",
+        "index": 593,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.8232421875
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.8271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.8369140625
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.8466796875
+      },
+      {
+        "test": "APT",
+        "index": 923,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 949,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.8466796875
+      },
+      {
+        "test": "APT",
+        "index": 1433,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.8447265625
+      },
+      {
+        "test": "RCT",
+        "index": 1519,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.8388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.8154296875
+      },
+      {
+        "test": "RCT",
+        "index": 1663,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8095703125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.7978515625
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.7763671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.7431640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.7080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.6826171875
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.6630859375
+      },
+      {
+        "test": "RCT",
+        "index": 2068,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.6611328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.6376953125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.5947265625
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.6083984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.6201171875
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.6123046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.6123046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.6025390625
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.5947265625
+      },
+      {
+        "test": "RCT",
+        "index": 2640,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.6240234375
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.6787109375
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.6865234375
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.7041015625
+      },
+      {
+        "test": "RCT",
+        "index": 2889,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.7470703125
+      },
+      {
+        "test": "APT",
+        "index": 2990,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 3002,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.7724609375
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8076171875
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.8369140625
+      },
+      {
+        "test": "RCT",
+        "index": 3268,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.8369140625
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.8408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.8408203125
+      },
+      {
+        "test": "APT",
+        "index": 3483,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.8447265625
+      },
+      {
+        "test": "RCT",
+        "index": 3774,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8466796875
+      },
+      {
+        "test": "APT",
+        "index": 3995,
+        "value": 410
+      },
+      {
+        "test": "RCT",
+        "index": 4027,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8447265625
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8447265625
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 32,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 385,
+    "apt_max_count": 502,
+    "occupancy_max_deviation": 0.8369140625,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 229,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 229,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.5224609375
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.5087890625
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.5107421875
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.5283203125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.4931640625
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.5126953125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.5185546875
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.5615234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.5751953125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.5673828125
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.5927734375
+      },
+      {
+        "test": "RCT",
+        "index": 1155,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.6005859375
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.6435546875
+      },
+      {
+        "test": "RCT",
+        "index": 1286,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.6259765625
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.6259765625
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.6181640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.6044921875
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.6181640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.5927734375
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.5615234375
+      },
+      {
+        "test": "RCT",
+        "index": 1783,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.5537109375
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.5654296875
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.5849609375
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.5537109375
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.5302734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.5087890625
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.5224609375
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.4990234375
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.4677734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.4697265625
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.4931640625
+      },
+      {
+        "test": "RCT",
+        "index": 2441,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.5595703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.6376953125
+      },
+      {
+        "test": "RCT",
+        "index": 2572,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.6591796875
+      },
+      {
+        "test": "RCT",
+        "index": 2653,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.6845703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.7431640625
+      },
+      {
+        "test": "RCT",
+        "index": 2780,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.7861328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.8134765625
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.8173828125
+      },
+      {
+        "test": "APT",
+        "index": 2979,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.8291015625
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.8232421875
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.7861328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.7724609375
+      },
+      {
+        "test": "RCT",
+        "index": 3277,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.7607421875
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.7138671875
+      },
+      {
+        "test": "RCT",
+        "index": 3442,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.7080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.7080078125
+      },
+      {
+        "test": "APT",
+        "index": 3553,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.7021484375
+      },
+      {
+        "test": "RCT",
+        "index": 3633,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.7177734375
+      },
+      {
+        "test": "RCT",
+        "index": 3678,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.7548828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.7724609375
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.7841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.8310546875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.8369140625
+      },
+      {
+        "test": "APT",
+        "index": 3996,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.8251953125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.8037109375
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 33,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 100,
+    "apt_max_count": 432,
+    "occupancy_max_deviation": 0.7255859375,
+    "occupancy_failed_windows": 57,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "RCT",
+      "index": 413,
+      "value": 41
+    },
+    "alarms": [
+      {
+        "test": "RCT",
+        "index": 413,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.5927734375
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.6376953125
+      },
+      {
+        "test": "RCT",
+        "index": 638,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.6376953125
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.6923828125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.6943359375
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.7080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.7255859375
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.7041015625
+      },
+      {
+        "test": "APT",
+        "index": 1001,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.6826171875
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.6669921875
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.6435546875
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.6220703125
+      },
+      {
+        "test": "RCT",
+        "index": 1268,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.6533203125
+      },
+      {
+        "test": "RCT",
+        "index": 1341,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.6708984375
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.6826171875
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.6845703125
+      },
+      {
+        "test": "APT",
+        "index": 1513,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.6923828125
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.6962890625
+      },
+      {
+        "test": "RCT",
+        "index": 1616,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.7080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.6357421875
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.5791015625
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.4931640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.4189453125
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.3798828125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.3564453125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.3076171875
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.2353515625
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.2333984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.2275390625
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.2373046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.2431640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.2119140625
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.1865234375
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.1982421875
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.1962890625
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.2314453125
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.2744140625
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.3349609375
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.3681640625
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.4111328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.4482421875
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.4462890625
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.4658203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.4912109375
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.4521484375
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.4208984375
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.3681640625
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.3525390625
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.3037109375
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.3154296875
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.3486328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.3271484375
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.3173828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.2841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.2861328125
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.2841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.3115234375
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 34,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 141,
+    "apt_max_count": 459,
+    "occupancy_max_deviation": 0.8017578125,
+    "occupancy_failed_windows": 56,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 511,
+      "value": 0.2216796875
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.2216796875
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.1962890625
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.1611328125
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.1572265625
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.2177734375
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.1845703125
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.1806640625
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.2080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.2412109375
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.3095703125
+      },
+      {
+        "test": "RCT",
+        "index": 1214,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.3974609375
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.4638671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.5087890625
+      },
+      {
+        "test": "RCT",
+        "index": 1362,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.6005859375
+      },
+      {
+        "test": "RCT",
+        "index": 1431,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.6884765625
+      },
+      {
+        "test": "APT",
+        "index": 1489,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.7216796875
+      },
+      {
+        "test": "RCT",
+        "index": 1555,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.7646484375
+      },
+      {
+        "test": "RCT",
+        "index": 1632,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.8017578125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.7841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.7744140625
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.7587890625
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.7119140625
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.7060546875
+      },
+      {
+        "test": "APT",
+        "index": 2015,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.7041015625
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.6806640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.6611328125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.6552734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.6103515625
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.5693359375
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.6025390625
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.5478515625
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.4970703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.4345703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.3642578125
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.3525390625
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.3505859375
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.3544921875
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.3603515625
+      },
+      {
+        "test": "RCT",
+        "index": 2944,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.4033203125
+      },
+      {
+        "test": "RCT",
+        "index": 3068,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.4638671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.5400390625
+      },
+      {
+        "test": "RCT",
+        "index": 3144,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.6142578125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.5908203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.6123046875
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.6435546875
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.6044921875
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.5537109375
+      },
+      {
+        "test": "RCT",
+        "index": 3566,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.5595703125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.5634765625
+      },
+      {
+        "test": "RCT",
+        "index": 3671,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.5830078125
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.6318359375
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.6474609375
+      },
+      {
+        "test": "RCT",
+        "index": 3879,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.6748046875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.7021484375
+      },
+      {
+        "test": "RCT",
+        "index": 4016,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.7666015625
+      },
+      {
+        "test": "APT",
+        "index": 4033,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.7451171875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 35,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 83,
+    "apt_max_count": 481,
+    "occupancy_max_deviation": 0.7880859375,
+    "occupancy_failed_windows": 45,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 1151,
+      "value": 0.1865234375
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.1865234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.1943359375
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.2138671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.2197265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.1884765625
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.2451171875
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.2607421875
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.3154296875
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.3115234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.3564453125
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.3623046875
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.3935546875
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.4072265625
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.3408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.3056640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.2919921875
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.2783203125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.2275390625
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.2490234375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.2177734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.2568359375
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.3408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.4052734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.4306640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.4384765625
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.4873046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.4873046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.5556640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.5126953125
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.4228515625
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.3388671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.2529296875
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.2314453125
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.2060546875
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.1923828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.1884765625
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.2783203125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.3798828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.4248046875
+      },
+      {
+        "test": "RCT",
+        "index": 3757,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3775,
+        "value": 0.4736328125
+      },
+      {
+        "test": "RCT",
+        "index": 3834,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.5380859375
+      },
+      {
+        "test": "RCT",
+        "index": 3892,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.6220703125
+      },
+      {
+        "test": "RCT",
+        "index": 3965,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.7060546875
+      },
+      {
+        "test": "APT",
+        "index": 4024,
+        "value": 410
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.7568359375
+      },
+      {
+        "test": "RCT",
+        "index": 4053,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.7880859375
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 36,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 42,
+    "apt_max_count": 243,
+    "occupancy_max_deviation": 0.5146484375,
+    "occupancy_failed_windows": 21,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 1343,
+      "value": 0.2177734375
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.2177734375
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.2314453125
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.2568359375
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.3232421875
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.3466796875
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.3525390625
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.3212890625
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.3837890625
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.4150390625
+      },
+      {
+        "test": "RCT",
+        "index": 1872,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.4833984375
+      },
+      {
+        "test": "occupancy",
+        "index": 1983,
+        "value": 0.5146484375
+      },
+      {
+        "test": "occupancy",
+        "index": 2047,
+        "value": 0.4853515625
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.4716796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.4892578125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.4970703125
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.4482421875
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.3681640625
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.2802734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.2314453125
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.2119140625
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.1884765625
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 37,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 21,
+    "apt_max_count": 157,
+    "occupancy_max_deviation": 0.5048828125,
+    "occupancy_failed_windows": 20,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 1535,
+      "value": 0.1591796875
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.1591796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.2060546875
+      },
+      {
+        "test": "occupancy",
+        "index": 2815,
+        "value": 0.2744140625
+      },
+      {
+        "test": "occupancy",
+        "index": 2879,
+        "value": 0.3798828125
+      },
+      {
+        "test": "occupancy",
+        "index": 2943,
+        "value": 0.4697265625
+      },
+      {
+        "test": "occupancy",
+        "index": 3007,
+        "value": 0.4580078125
+      },
+      {
+        "test": "occupancy",
+        "index": 3071,
+        "value": 0.4873046875
+      },
+      {
+        "test": "occupancy",
+        "index": 3135,
+        "value": 0.5048828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3199,
+        "value": 0.4794921875
+      },
+      {
+        "test": "occupancy",
+        "index": 3263,
+        "value": 0.4580078125
+      },
+      {
+        "test": "occupancy",
+        "index": 3327,
+        "value": 0.3974609375
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.3076171875
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.2119140625
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.1962890625
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.1884765625
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.1552734375
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.1513671875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.1591796875
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.1728515625
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.1826171875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 38,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 18,
+    "apt_max_count": 166,
+    "occupancy_max_deviation": 0.4775390625,
+    "occupancy_failed_windows": 9,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 511,
+      "value": 0.4658203125
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.4658203125
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.4775390625
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.4599609375
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.3916015625
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.3603515625
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.3603515625
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.3408203125
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.2587890625
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.1728515625
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 39,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 50,
+    "apt_max_count": 246,
+    "occupancy_max_deviation": 0.3662109375,
+    "occupancy_failed_windows": 27,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 511,
+      "value": 0.2763671875
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 511,
+        "value": 0.2763671875
+      },
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.2080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 639,
+        "value": 0.1591796875
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.1708984375
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.2099609375
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.1982421875
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.1767578125
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.1787109375
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.1650390625
+      },
+      {
+        "test": "occupancy",
+        "index": 1471,
+        "value": 0.1552734375
+      },
+      {
+        "test": "RCT",
+        "index": 1483,
+        "value": 41
+      },
+      {
+        "test": "occupancy",
+        "index": 1535,
+        "value": 0.2509765625
+      },
+      {
+        "test": "occupancy",
+        "index": 1599,
+        "value": 0.2490234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1663,
+        "value": 0.2392578125
+      },
+      {
+        "test": "occupancy",
+        "index": 1727,
+        "value": 0.2802734375
+      },
+      {
+        "test": "occupancy",
+        "index": 1791,
+        "value": 0.2490234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1855,
+        "value": 0.2294921875
+      },
+      {
+        "test": "occupancy",
+        "index": 1919,
+        "value": 0.1708984375
+      },
+      {
+        "test": "occupancy",
+        "index": 2495,
+        "value": 0.1748046875
+      },
+      {
+        "test": "occupancy",
+        "index": 2559,
+        "value": 0.1923828125
+      },
+      {
+        "test": "occupancy",
+        "index": 2623,
+        "value": 0.2080078125
+      },
+      {
+        "test": "occupancy",
+        "index": 2687,
+        "value": 0.2060546875
+      },
+      {
+        "test": "occupancy",
+        "index": 2751,
+        "value": 0.1630859375
+      },
+      {
+        "test": "occupancy",
+        "index": 3839,
+        "value": 0.1611328125
+      },
+      {
+        "test": "occupancy",
+        "index": 3903,
+        "value": 0.1826171875
+      },
+      {
+        "test": "occupancy",
+        "index": 3967,
+        "value": 0.2451171875
+      },
+      {
+        "test": "occupancy",
+        "index": 4031,
+        "value": 0.3173828125
+      },
+      {
+        "test": "occupancy",
+        "index": 4095,
+        "value": 0.3662109375
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 40,
+    "method": "amplitude",
+    "passed": false,
+    "longest_symbol_run": 26,
+    "apt_max_count": 108,
+    "occupancy_max_deviation": 0.3173828125,
+    "occupancy_failed_windows": 25,
+    "occupancy_complete_windows": 57,
+    "apt_trailing_samples": 0,
+    "first_alarm": {
+      "test": "occupancy",
+      "index": 575,
+      "value": 0.1650390625
+    },
+    "alarms": [
+      {
+        "test": "occupancy",
+        "index": 575,
+        "value": 0.1650390625
+      },
+      {
+        "test": "occupancy",
+        "index": 703,
+        "value": 0.1708984375
+      },
+      {
+        "test": "occupancy",
+        "index": 767,
+        "value": 0.1962890625
+      },
+      {
+        "test": "occupancy",
+        "index": 831,
+        "value": 0.2236328125
+      },
+      {
+        "test": "occupancy",
+        "index": 895,
+        "value": 0.2841796875
+      },
+      {
+        "test": "occupancy",
+        "index": 959,
+        "value": 0.3173828125
+      },
+      {
+        "test": "occupancy",
+        "index": 1023,
+        "value": 0.3115234375
+      },
+      {
+        "test": "occupancy",
+        "index": 1087,
+        "value": 0.2998046875
+      },
+      {
+        "test": "occupancy",
+        "index": 1151,
+        "value": 0.2998046875
+      },
+      {
+        "test": "occupancy",
+        "index": 1215,
+        "value": 0.2880859375
+      },
+      {
+        "test": "occupancy",
+        "index": 1279,
+        "value": 0.3134765625
+      },
+      {
+        "test": "occupancy",
+        "index": 1343,
+        "value": 0.2763671875
+      },
+      {
+        "test": "occupancy",
+        "index": 1407,
+        "value": 0.2001953125
+      },
+      {
+        "test": "occupancy",
+        "index": 2111,
+        "value": 0.1533203125
+      },
+      {
+        "test": "occupancy",
+        "index": 2175,
+        "value": 0.1533203125
+      },
+      {
+        "test": "occupancy",
+        "index": 2239,
+        "value": 0.1591796875
+      },
+      {
+        "test": "occupancy",
+        "index": 2303,
+        "value": 0.1787109375
+      },
+      {
+        "test": "occupancy",
+        "index": 2367,
+        "value": 0.2177734375
+      },
+      {
+        "test": "occupancy",
+        "index": 2431,
+        "value": 0.1787109375
+      },
+      {
+        "test": "occupancy",
+        "index": 3391,
+        "value": 0.1962890625
+      },
+      {
+        "test": "occupancy",
+        "index": 3455,
+        "value": 0.2255859375
+      },
+      {
+        "test": "occupancy",
+        "index": 3519,
+        "value": 0.2490234375
+      },
+      {
+        "test": "occupancy",
+        "index": 3583,
+        "value": 0.2548828125
+      },
+      {
+        "test": "occupancy",
+        "index": 3647,
+        "value": 0.2314453125
+      },
+      {
+        "test": "occupancy",
+        "index": 3711,
+        "value": 0.2138671875
+      }
+    ],
+    "adc_alarms": []
+  },
+  {
+    "run": 14,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 73,
+    "occupancy_max_deviation": 0.05875030547409579,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 40,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 15,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 105,
+    "occupancy_max_deviation": 0.06234344452590421,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 16,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 98,
+    "occupancy_max_deviation": 0.052600730083088965,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 17,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.05746922348484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 18,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 105,
+    "occupancy_max_deviation": 0.05090153042521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 19,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.05850592619745845,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 20,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.07504734848484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 21,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 110,
+    "occupancy_max_deviation": 0.05843719452590421,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 22,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 94,
+    "occupancy_max_deviation": 0.05160984848484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 23,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 94,
+    "occupancy_max_deviation": 0.0682028195259042,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 24,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 104,
+    "occupancy_max_deviation": 0.06332859848484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 25,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.052600730083088965,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 26,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 92,
+    "occupancy_max_deviation": 0.06262028042521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 27,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 110,
+    "occupancy_max_deviation": 0.06241217619745845,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 28,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 85,
+    "occupancy_max_deviation": 0.054821144916911035,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 29,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.05285465542521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 30,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 99,
+    "occupancy_max_deviation": 0.05942234848484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 31,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 113,
+    "occupancy_max_deviation": 0.0682028195259042,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 32,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 74,
+    "occupancy_max_deviation": 0.060413230083088965,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 33,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 114,
+    "occupancy_max_deviation": 0.06234344452590421,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 34,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 93,
+    "occupancy_max_deviation": 0.05942234848484848,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 35,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 107,
+    "occupancy_max_deviation": 0.0642965695259042,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 36,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 74,
+    "occupancy_max_deviation": 0.05579102517106549,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 37,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 100,
+    "occupancy_max_deviation": 0.04308903042521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 38,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 93,
+    "occupancy_max_deviation": 0.06847965542521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 39,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 103,
+    "occupancy_max_deviation": 0.06822573008308896,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 40,
+    "method": "difference",
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 95,
+    "occupancy_max_deviation": 0.05480778042521994,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 56,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 14,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 75,
+    "occupancy_max_deviation": 0.06430406066536204,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 16,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 15,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 90,
+    "occupancy_max_deviation": 0.08037625366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 16,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 74,
+    "occupancy_max_deviation": 0.09990750366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 17,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 90,
+    "occupancy_max_deviation": 0.09014187866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 18,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 82,
+    "occupancy_max_deviation": 0.08232937866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 19,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 92,
+    "occupancy_max_deviation": 0.08774156066536204,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 20,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 6,
+    "apt_max_count": 84,
+    "occupancy_max_deviation": 0.09404812866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 21,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 79,
+    "occupancy_max_deviation": 0.09209500366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 22,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 87,
+    "occupancy_max_deviation": 0.09990750366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 23,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 110,
+    "occupancy_max_deviation": 0.10576687866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 24,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 93,
+    "occupancy_max_deviation": 0.10186062866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 25,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 97,
+    "occupancy_max_deviation": 0.11162625366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 26,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 95,
+    "occupancy_max_deviation": 0.09600125366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 27,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 96,
+    "occupancy_max_deviation": 0.11162625366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 28,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 83,
+    "occupancy_max_deviation": 0.09014187866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 29,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 106,
+    "occupancy_max_deviation": 0.10381375366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 30,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 82,
+    "occupancy_max_deviation": 0.09404812866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 31,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 86,
+    "occupancy_max_deviation": 0.09795437866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 32,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 93,
+    "occupancy_max_deviation": 0.08188218566536204,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 33,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 94,
+    "occupancy_max_deviation": 0.09795437866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 34,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 93,
+    "occupancy_max_deviation": 0.08623562866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 35,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 78,
+    "occupancy_max_deviation": 0.10967312866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 36,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 94,
+    "occupancy_max_deviation": 0.08428250366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 37,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 90,
+    "occupancy_max_deviation": 0.09600125366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 38,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 104,
+    "occupancy_max_deviation": 0.10772000366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 39,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 5,
+    "apt_max_count": 82,
+    "occupancy_max_deviation": 0.10381375366927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  },
+  {
+    "run": 40,
+    "method": "pairmean_difference",
+    "passed": true,
+    "longest_symbol_run": 4,
+    "apt_max_count": 103,
+    "occupancy_max_deviation": 0.10967312866927592,
+    "occupancy_failed_windows": 0,
+    "occupancy_complete_windows": 24,
+    "apt_trailing_samples": 511,
+    "first_alarm": null,
+    "alarms": [],
+    "adc_alarms": []
+  }
+]

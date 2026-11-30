@@ -1,0 +1,26 @@
+[
+  {
+    "energy_scale": 0.03,
+    "method": "cycle_positive"
+  },
+  {
+    "energy_scale": 0.01,
+    "method": "prepared_quiet"
+  },
+  {
+    "energy_scale": 0.1,
+    "method": "prepared_active"
+  },
+  {
+    "energy_scale": 0.3,
+    "method": "prepared_active"
+  },
+  {
+    "energy_scale": 1.0,
+    "method": "prepared_active"
+  },
+  {
+    "energy_scale": 3.0,
+    "method": "cycle_negative"
+  }
+]

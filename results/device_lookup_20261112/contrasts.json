@@ -1,0 +1,62 @@
+[
+  {
+    "read_V": -1,
+    "prep_magnitude_V": 1.5,
+    "positive_records": [
+      "Run3214",
+      "Run3213",
+      "Run3212"
+    ],
+    "negative_records": [
+      "Run3219",
+      "Run3218",
+      "Run3217"
+    ],
+    "positive_sigma_median": 7.786642419673879,
+    "negative_sigma_median": 257.26388776435704,
+    "positive_mean_mA": 50.93284234982414,
+    "negative_mean_mA": 30.77837780577673,
+    "ratio_negative_positive": 33.03912956299999,
+    "independent_preparation_blocks_per_polarity": 1
+  },
+  {
+    "read_V": -1,
+    "prep_magnitude_V": 2,
+    "positive_records": [
+      "Run3201",
+      "Run3200",
+      "Run3199"
+    ],
+    "negative_records": [
+      "Run3209",
+      "Run3208",
+      "Run3207",
+      "Run3206",
+      "Run3205"
+    ],
+    "positive_sigma_median": 6.327281738913755,
+    "negative_sigma_median": 144.57124979850997,
+    "positive_mean_mA": 52.64672302285263,
+    "negative_mean_mA": 31.28774808432878,
+    "ratio_negative_positive": 22.848871879590025,
+    "independent_preparation_blocks_per_polarity": 1
+  },
+  {
+    "read_V": -1.5,
+    "prep_magnitude_V": 1,
+    "positive_records": [
+      "Run3195",
+      "Run3194"
+    ],
+    "negative_records": [
+      "Run3190",
+      "Run3189"
+    ],
+    "positive_sigma_median": 337.3330187236876,
+    "negative_sigma_median": 580.904169993851,
+    "positive_mean_mA": 70.95923759575986,
+    "negative_mean_mA": 69.19668128916828,
+    "ratio_negative_positive": 1.7220495408119971,
+    "independent_preparation_blocks_per_polarity": 1
+  }
+]

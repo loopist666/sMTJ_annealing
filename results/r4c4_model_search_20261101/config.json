@@ -1,0 +1,20 @@
+{
+ "date":"2026-11-01",
+ "scope":"Exploratory model search on previously inspected same-R4C4 records. New optimization problems are generated only after hyperparameters are frozen. No new hardware experiment.",
+ "train":{"active":[3205,3206,3207,3217],"quiet":[3199,3200,3212]},
+ "validation":{"active":[3208,3218],"quiet":[3201,3213]},
+ "test":{"active":[3209,3219],"quiet":[3214]},
+ "models":["gaussian_ar","jump_iid","jump_rate","markov_2","markov_3","markov_5","markov_8","semimarkov_3","semimarkov_5","hybrid_3"],
+ "model_selection":"Lowest mode-balanced validation one-step negative log likelihood, nats per sample; no model reselection from test. Generative diagnostics reported separately.",
+ "event_threshold":"6 times robust sigma of current increments pooled from quiet TRAIN records; fixed across records/modes. Consecutive exceedances form one observable event.",
+ "sample_window_s":[10,140],"ema_tau_s":2.0,"activity_tau_s":1.0,
+ "gains":[0.25,0.5,1,2,4],"hybrid_weights":[0.25,0.5,0.75],"rate_taus_s":[0.25,1,4],"state_counts":[2,3,5],"switch_fractions":[0.25,0.5,0.75],"restart_periods":[64,128,256],
+ "families":["weighted_maxcut","dense_glass","sparse_glass"],"spins":20,
+ "train_problem_seed":1150100,"test_problem_seed":2150100,
+ "train_instances_per_family":4,"test_instances_per_family":12,
+ "train_software_starts":24,"test_software_starts":48,"steps":2048,
+ "source_generation_replicates":80,"bootstrap_repetitions":3000,
+ "solver_selection":"Lowest mean best normalized energy gap on validation traces and training problems; ties prefer higher success. All methods receive identical initial spins/sites within a paired experiment.",
+ "costs":{"settling_s":10,"success_target":0.99,"controller_power_scenarios_W":[0,0.01,0.1,1],"preparation_amortization_scenarios":[1,5,20]},
+ "cautions":["Multi-state bins are statistical output regimes, not proven independently writable magnetic states.","Record splits share preparation episodes; trial reuse does not create hardware repetitions.","The known programmed voltage and compliance limit actual device-energy inference.","All gains and mixing controls here are software controls, not newly measured device programming abilities."]
+}

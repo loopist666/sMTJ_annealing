@@ -1,0 +1,97 @@
+{
+  "status": "Planning assumptions and algebra, not measured PCB results",
+  "date": "2026-11-10",
+  "physical_device_identity": "R4C4_R4C5_same_device; not two independent sources",
+  "specifications": {
+    "OPA547_typical_Iq_A": 0.01,
+    "AD7768_low_power_W_per_channel": 0.009375,
+    "AD7768_fast_power_W_per_channel": 0.0515,
+    "specification_urls": [
+      "https://www.ti.com/product/OPA547",
+      "https://www.analog.com/en/products/AD7768.html"
+    ]
+  },
+  "assumptions": {
+    "ports": 8,
+    "supply_rails_V": [
+      -6,
+      6
+    ],
+    "read_voltage_V": -1,
+    "shunt_ohm": 1,
+    "adc_channels": 24,
+    "other_analog_W": 0.5,
+    "DAC_and_reference_W": 0.1,
+    "digital_and_link_W": 1.5,
+    "conversion_efficiency": 0.85,
+    "current_limit_peak_target_A": 0.105,
+    "current_limit_target_note": "Not a proven safe device rating; tolerances and overshoot require verification"
+  },
+  "read_budget": [
+    {
+      "current_A": 0.03,
+      "dut_W": 0.03,
+      "shunt_W": 0.0009,
+      "driver_W": 0.2691,
+      "port_W": 0.3,
+      "eight_ports_W": 2.4,
+      "board_input_eco_W": 5.5588235294117645,
+      "board_input_fast_W": 6.748235294117647
+    },
+    {
+      "current_A": 0.052,
+      "dut_W": 0.052,
+      "shunt_W": 0.002704,
+      "driver_W": 0.377296,
+      "port_W": 0.432,
+      "eight_ports_W": 3.456,
+      "board_input_eco_W": 6.801176470588235,
+      "board_input_fast_W": 7.990588235294117
+    }
+  ],
+  "example_preparation": {
+    "current_A": 0.085,
+    "voltage_magnitude_V": 1.5,
+    "duration_s": 18,
+    "dut_energy_J": 2.295,
+    "port_with_driver_energy_J": 11.34
+  },
+  "payload_bytes_per_second": {
+    "1000": 72000,
+    "10000": 720000,
+    "256000": 18432000
+  },
+  "million_samples_hours": {
+    "28": 9.920634920634921,
+    "112.45": 2.4702336841065162,
+    "1000": 0.2777777777777778
+  },
+  "example_independent_replicas": [
+    {
+      "M": 1,
+      "single_p": 0.3,
+      "P_any_success": 0.30000000000000004
+    },
+    {
+      "M": 2,
+      "single_p": 0.3,
+      "P_any_success": 0.51
+    },
+    {
+      "M": 4,
+      "single_p": 0.3,
+      "P_any_success": 0.7599
+    },
+    {
+      "M": 8,
+      "single_p": 0.3,
+      "P_any_success": 0.94235199
+    }
+  ],
+  "limitations": [
+    "Replica numbers are hypothetical, not extrapolated measured success",
+    "Digital/analog overhead and efficiency are assumptions",
+    "No measured entropy rate established; fresh entropy budget remains unset",
+    "Nominal ADC sample rate does not establish useful independent sample rate"
+  ]
+}

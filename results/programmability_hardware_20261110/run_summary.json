@@ -1,0 +1,13 @@
+{
+  "records": 34,
+  "selected_Z_ohm": {
+    "quiet": 10000,
+    "active": 1000
+  },
+  "checks": {
+    "causal_prefix_invariance": true,
+    "quantizer_half_LSB_bound": true,
+    "constant_input_rejection": true
+  },
+  "provenance": "2026-10-29 measured traces; electronics simulation; no live hardware"
+}

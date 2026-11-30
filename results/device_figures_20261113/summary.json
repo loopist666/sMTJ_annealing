@@ -1,0 +1,43 @@
+{
+  "probability_MAE_pp": {
+    "frozen": 21.14481525625745,
+    "past_512": 3.902860548271752
+  },
+  "multiplication_n": 3356,
+  "multiplication_MAE_pp": 4.2611680572109645,
+  "multiplication_max_error_pp": 9.527711561382596,
+  "cross_covariance_MAE_pp": 0.7881381575489295,
+  "same_stream_MAE_pp": 15.421930870083433,
+  "software_200_repeat_MAE_pp": {
+    "median": 0.452085816448153,
+    "p025": 0.25074195470798594,
+    "p975": 0.8353098927294396
+  },
+  "example_p025_q075": {
+    "target": 0.1875,
+    "observed": 0.28277711561382596,
+    "same_stream": 0.3477353992848629
+  },
+  "shape": [
+    {
+      "mode": "quiet",
+      "normalized_increment_tail_gt3": 0.0031178358551123336,
+      "per_record_lag1": [
+        0.9490631760907217,
+        0.8815593599808099,
+        0.914195031820139
+      ]
+    },
+    {
+      "mode": "active",
+      "normalized_increment_tail_gt3": 0.012379642365887207,
+      "per_record_lag1": [
+        0.9050336342138553,
+        0.8835498920834988,
+        0.9132288310072907
+      ]
+    }
+  ],
+  "all_lookup_sigma_reproduced": true,
+  "previous_probability_results_reproduced": true
+}

@@ -1,0 +1,85 @@
+{
+  "bank": {
+    "cycle_positive": {
+      "train": [
+        "160R4C51V",
+        "160R4C51V2"
+      ],
+      "validation": [
+        "160R4C51V3"
+      ],
+      "test": [
+        "160R4C51V4",
+        "160R4C51V5",
+        "160R4C51V6"
+      ]
+    },
+    "cycle_negative": {
+      "train": [
+        "160R4C5-1V",
+        "160R4C5-1V2"
+      ],
+      "validation": [
+        "160R4C5-1V3"
+      ],
+      "test": [
+        "160R4C5-1V4",
+        "160R4C5-1V5",
+        "160R4C5-1V6"
+      ]
+    },
+    "prepared_quiet": {
+      "train": [
+        "Run3212"
+      ],
+      "validation": [
+        "Run3213"
+      ],
+      "test": [
+        "Run3214"
+      ]
+    },
+    "prepared_active": {
+      "train": [
+        "Run3217"
+      ],
+      "validation": [
+        "Run3218"
+      ],
+      "test": [
+        "Run3219"
+      ]
+    }
+  },
+  "calibration": {
+    "cycle_positive": {
+      "sigma_uA": 86.01980918594346,
+      "mean_uA": 23.157546396341246,
+      "ar_b_uA": 0.6832100123731228,
+      "ar_phi": 0.9605569455830145,
+      "ar_innovation_sigma_uA": 23.566191102763995
+    },
+    "cycle_negative": {
+      "sigma_uA": 1438.4485641208296,
+      "mean_uA": -0.2775049508522338,
+      "ar_b_uA": -1.5948584879714658,
+      "ar_phi": 0.7742387570561846,
+      "ar_innovation_sigma_uA": 916.0853103772401
+    },
+    "prepared_quiet": {
+      "sigma_uA": 9.961269591493801,
+      "mean_uA": 13.389519813169192,
+      "ar_b_uA": 1.3024028003452013,
+      "ar_phi": 0.9101785767866926,
+      "ar_innovation_sigma_uA": 3.539097459955998
+    },
+    "prepared_active": {
+      "sigma_uA": 247.40229255408994,
+      "mean_uA": 41.922605354606354,
+      "ar_b_uA": 9.749616047885722,
+      "ar_phi": 0.7720344960174172,
+      "ar_innovation_sigma_uA": 157.389445389173
+    }
+  },
+  "reference_sigma_uA": 1438.4485641208296
+}

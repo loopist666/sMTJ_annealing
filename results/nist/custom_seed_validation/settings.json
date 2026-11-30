@@ -1,0 +1,1485 @@
+[
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-8"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 17:19:15"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-7"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 17:14:40"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-6"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 17:09:56"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:19"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-5"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 17:04:47"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-4"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 17:00:16"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-3"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 16:55:36"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:21"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-2"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 16:51:04"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "=================================="
+  ],
+  [
+    "160-R6C6-0.01v-1"
+  ],
+  [
+    "=================================="
+  ],
+  [],
+  [
+    "Test Name",
+    "Custom Test_2#1@1"
+  ],
+  [
+    "Mode",
+    "Sampling"
+  ],
+  [
+    "Speed",
+    "Normal"
+  ],
+  [
+    "Interval",
+    "0.01"
+  ],
+  [
+    "Hold Time",
+    "0"
+  ],
+  [
+    "Site Coordinate",
+    "0,0"
+  ],
+  [
+    "Last Executed",
+    "06/25/2026 16:46:16"
+  ],
+  [
+    "Clarius+ Version",
+    "V1.12"
+  ],
+  [
+    "Execution Time",
+    "00:00:04:20"
+  ],
+  [
+    "Interlock",
+    "High Voltage Disabled"
+  ],
+  [],
+  [
+    "Device Terminal",
+    "B",
+    "A"
+  ],
+  [
+    "Instrument",
+    "GNDU",
+    "SMU1"
+  ],
+  [
+    "Name",
+    "N/A",
+    "AV"
+  ],
+  [
+    "Operation Mode",
+    "Common",
+    "Voltage Bias"
+  ],
+  [
+    "Bias",
+    "0",
+    "0.01"
+  ],
+  [
+    "Number of Points",
+    "N/A",
+    "4096"
+  ],
+  [
+    "Compliance",
+    "N/A",
+    "0.105"
+  ],
+  [
+    "Measure Current",
+    "N/A",
+    "Measured"
+  ],
+  [
+    "Measure Voltage",
+    "N/A",
+    "Programmed"
+  ],
+  [
+    "Current Range",
+    "N/A",
+    "Limited Auto=1uA"
+  ],
+  [
+    "Voltage Range",
+    "N/A",
+    "Best Fixed"
+  ],
+  [
+    "AC Measure I Range",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Dual Sweep",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Mode",
+    "N/A",
+    "Disabled"
+  ],
+  [
+    "Pulse On Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Off Time",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Pulse Base Voltage",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Presoak",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Mode",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Start Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Stop Frequency",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "Frequency Points",
+    "N/A",
+    "N/A"
+  ],
+  [
+    "AC Drive Signal",
+    "N/A",
+    "OFF"
+  ],
+  [
+    "Overvoltage Protection"
+  ],
+  [
+    "Compensation",
+    "NA"
+  ],
+  [
+    "CVU Path",
+    "NA"
+  ],
+  [
+    "     "
+  ],
+  [
+    "     "
+  ]
+]

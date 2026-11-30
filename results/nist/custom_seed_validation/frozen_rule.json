@@ -1,0 +1,82 @@
+{
+  "adc_bits": 12,
+  "adc_current_range_A": [
+    -5e-08,
+    2e-07
+  ],
+  "adc_lsb_A": 6.103515625e-11,
+  "calibration_sheet": "160-R6C6-0.01v-1",
+  "calibration_raw_indices": [
+    0,
+    1024
+  ],
+  "difference": "current sample minus previous sample within each acquisition",
+  "primary_k": 8,
+  "thresholds_adc_counts": {
+    "2": [
+      0.0
+    ],
+    "4": [
+      -19.0,
+      0.0,
+      17.0
+    ],
+    "8": [
+      -42.25,
+      -19.0,
+      -8.0,
+      0.0,
+      8.0,
+      17.0,
+      41.25
+    ]
+  },
+  "thresholds_A": {
+    "2": [
+      0.0
+    ],
+    "4": [
+      -1.1596679687499999e-09,
+      0.0,
+      1.03759765625e-09
+    ],
+    "8": [
+      -2.5787353515625e-09,
+      -1.1596679687499999e-09,
+      -4.8828125e-10,
+      0.0,
+      4.8828125e-10,
+      1.03759765625e-09,
+      2.5177001953125e-09
+    ]
+  },
+  "threshold_equality": "upper bin (searchsorted side=right)",
+  "calibration_occupancy": [
+    0.12512218963831867,
+    0.1241446725317693,
+    0.11827956989247312,
+    0.12903225806451613,
+    0.12512218963831867,
+    0.12218963831867058,
+    0.13098729227761485,
+    0.12512218963831867
+  ],
+  "health": {
+    "h_design_assumed_not_validated": 0.5,
+    "alpha_design": 9.5367431640625e-07,
+    "rct_fail_count": 41,
+    "apt_window": 512,
+    "apt_fail_count": 410,
+    "occupancy_window": 512,
+    "occupancy_stride": 64,
+    "occupancy_tolerance": 0.15,
+    "adc_identical_fail_count": 41,
+    "adc_rail_codes": [
+      0,
+      4095
+    ]
+  },
+  "frozen_before_this_evaluation": true,
+  "independent_prospective_validation": false,
+  "reason": "Readout family was selected in previous retrospective analysis; data already inspected"
+}

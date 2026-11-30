@@ -1,0 +1,2 @@
+method,problem,family,seed,active_run,quiet_run,steps,best_energy,final_energy,optimum,gap,success,final_success,first_hit_step,restarts,uphill_accepts,accepted
+amplitude_restart,test_weighted_maxcut_00,weighted_maxcut,0,3219,3214,2048,-11.471157467992454,-2.3201693533916625,-11.471157467992452,0.0,True,False,120,15,237,557

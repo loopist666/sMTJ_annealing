@@ -1,0 +1,21 @@
+{
+  "user_confirmed": {
+    "same_device_all_three_workbooks": true,
+    "external_magnetic_field": "none applied",
+    "structure_reference": "Previous 重构 sMTJ Ising Solver Demo chat and work/device_structure.png"
+  },
+  "instrument_clock_date": "2026-10-29",
+  "clock_timezone": "not specified in source",
+  "read_voltage_V": -1,
+  "common_window_s": [
+    10,
+    140
+  ],
+  "ema_tau_s": 2,
+  "high_voltage_prep_duration_sampled_s": "approximately 17.9, not calibrated minimum switching duration",
+  "unrecorded_gaps_voltage": "unknown",
+  "light_and_temperature": "not supplied for this batch",
+  "voltage_column": "programmed, not measured",
+  "current_compliance_A": 0.105,
+  "limits": "One conditioning event per amplitude/sign. Repeated reads are not independent write cycles."
+}

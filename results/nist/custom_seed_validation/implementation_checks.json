@@ -1,0 +1,9 @@
+{
+  "rct_40_no_alarm": true,
+  "rct_41_alarm_at_40": true,
+  "apt_409_no_alarm": true,
+  "apt_410_alarm_at_409": true,
+  "balanced_periodic_is_documented_blind_spot": true,
+  "adc_stuck_alarm_independent_of_symbol_monitor": true,
+  "all_checks_passed": true
+}

@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "file": "TRNG IT#1.xlsx",
+      "sha256": "580b3d0481692d46be5156393a22920dd51b32b861eaa914afee8b6a5414e515"
+    },
+    {
+      "file": "TRNG IT#12-17.xlsx",
+      "sha256": "374d29e0dd8615b0b264365d87a3b47a857663dcfaa3b1e9869d878e50dd0560"
+    },
+    {
+      "file": "TRNG IT#2.xlsx",
+      "sha256": "2e6ed49aa0c6298c984e7899a26cbe04248bde082da92648bf28affb615676a9"
+    },
+    {
+      "file": "TRNG IT#3.xlsx",
+      "sha256": "b953ca778e5541dc3d5069b9b77e3f8d4799f072f99470e9b0ef9760c1313a02"
+    },
+    {
+      "file": "TRNG IT#4.xlsx",
+      "sha256": "690ca52329a83d0d51743b1be764bac4437343abae9aaba8c918de9906dc7405"
+    },
+    {
+      "file": "TRNG IT#5.xlsx",
+      "sha256": "f91e775797ca6abfb576f95f19bdd9eeb57cc5df3465ab6634d0bd7fd46eff7d"
+    },
+    {
+      "file": "TRNG IT#6-11.xlsx",
+      "sha256": "683448e79fbcefef5ffe1e4b454ea698e1f66e7e6149444519fa7e63edc883e6"
+    },
+    {
+      "file": "TRNG IT#rest.xlsx",
+      "sha256": "8f1f40f3cff8279f7875f492deeece53a93a944c30227313d9bffd5e206f4a48"
+    }
+  ],
+  "device_count": 1,
+  "other_device_data_included": false,
+  "user_instrument": "Keithley 4200A-SCS",
+  "user_location": "West Lafayette IN",
+  "actual_lab_mains_hz": "not confirmed by user",
+  "data_publication_status": "not assumed public; no upload performed",
+  "nist_binary_sha256": "1f81bd3540f86ed4b6a3afeb030080ff5d1a578249fc34158594f94f6320530e"
+}

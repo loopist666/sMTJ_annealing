@@ -1,0 +1,58 @@
+{
+  "quantile_k2": {
+    "kind": "quantile",
+    "k": 2,
+    "bits": 1,
+    "thresholds_nA": [
+      31.985369020048903
+    ]
+  },
+  "quantile_k4": {
+    "kind": "quantile",
+    "k": 4,
+    "bits": 2,
+    "thresholds_nA": [
+      28.746972802196048,
+      31.985369020048903,
+      37.50192156815048
+    ]
+  },
+  "quantile_k8": {
+    "kind": "quantile",
+    "k": 8,
+    "bits": 3,
+    "thresholds_nA": [
+      26.778019801554347,
+      28.746972802196048,
+      30.56413611091099,
+      31.985369020048903,
+      34.08425008899483,
+      37.50192156815048,
+      42.14855442441494
+    ]
+  },
+  "fixed_1nA": {
+    "kind": "fixed_width",
+    "k": 250,
+    "bits": 8,
+    "width_nA": 1.0,
+    "low_nA": -50.0,
+    "high_nA": 200.0
+  },
+  "fixed_2nA": {
+    "kind": "fixed_width",
+    "k": 125,
+    "bits": 7,
+    "width_nA": 2.0,
+    "low_nA": -50.0,
+    "high_nA": 200.0
+  },
+  "fixed_4nA": {
+    "kind": "fixed_width",
+    "k": 63,
+    "bits": 6,
+    "width_nA": 4.0,
+    "low_nA": -50.0,
+    "high_nA": 200.0
+  }
+}

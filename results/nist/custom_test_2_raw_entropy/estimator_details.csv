@@ -1,0 +1,531 @@
+input,estimator,h_symbols,h_per_bit
+fixed_1nA_pooled,Most Common Value,4.095593302251679,0.8993316987770521
+fixed_1nA_pooled,Collision Test (for bit strings only),,1.0
+fixed_1nA_pooled,Markov Test (for bit strings only),,0.6114876843902661
+fixed_1nA_pooled,Compression Test (for bit strings only),,0.15605655929616685
+fixed_1nA_pooled,T-Tuple Test,1.1716998139350163,0.17524460381417656
+fixed_1nA_pooled,LRS Test,1.389447418832295,0.19447258330097575
+fixed_1nA_pooled,Multi Most Common in Window Test,0.9793394120707748,0.8666634244876572
+fixed_1nA_pooled,Lag Prediction Test,1.0310157741523471,0.13169451624299067
+fixed_1nA_pooled,Multi Markov Model with Counting Test (MultiMMC),1.0310133859081911,0.1282601538876165
+fixed_1nA_pooled,LZ78Y Test,1.030977553794614,0.20040095007548547
+fixed_1nA_run1,Most Common Value,2.8361971801360593,0.7658505821951502
+fixed_1nA_run1,Collision Test (for bit strings only),,1.0
+fixed_1nA_run1,Markov Test (for bit strings only),,0.6273952675604726
+fixed_1nA_run1,Compression Test (for bit strings only),,0.20906708659698883
+fixed_1nA_run1,T-Tuple Test,1.8014674497081498,0.238529150984881
+fixed_1nA_run1,LRS Test,2.0546496002636667,0.29913483812332714
+fixed_1nA_run1,Multi Most Common in Window Test,,0.7865824932203115
+fixed_1nA_run1,Lag Prediction Test,1.8267069596602776,0.2623878710123148
+fixed_1nA_run1,Multi Markov Model with Counting Test (MultiMMC),1.930880528879729,0.25846674819468207
+fixed_1nA_run1,LZ78Y Test,1.9239002642898217,0.6256168639736606
+fixed_1nA_run2,Most Common Value,2.801736295461186,0.6587902557194115
+fixed_1nA_run2,Collision Test (for bit strings only),,1.0
+fixed_1nA_run2,Markov Test (for bit strings only),,0.7764769305826695
+fixed_1nA_run2,Compression Test (for bit strings only),,0.15285193851071874
+fixed_1nA_run2,T-Tuple Test,0.8936755886130223,0.14906907617939014
+fixed_1nA_run2,LRS Test,1.086602543241303,0.15834989507063113
+fixed_1nA_run2,Multi Most Common in Window Test,1.1848960020029686,0.6595752913195236
+fixed_1nA_run2,Lag Prediction Test,1.1082514412700117,0.14233992260713196
+fixed_1nA_run2,Multi Markov Model with Counting Test (MultiMMC),1.1082280814530447,0.1388161394455308
+fixed_1nA_run2,LZ78Y Test,1.107876990688922,0.6590182486502651
+fixed_1nA_run3,Most Common Value,2.4559464866890584,0.8563629664578156
+fixed_1nA_run3,Collision Test (for bit strings only),,1.0
+fixed_1nA_run3,Markov Test (for bit strings only),,0.6636269682074505
+fixed_1nA_run3,Compression Test (for bit strings only),,0.18882881687795228
+fixed_1nA_run3,T-Tuple Test,1.4633895365279068,0.23886309707133563
+fixed_1nA_run3,LRS Test,1.858171015734404,0.2681957156714988
+fixed_1nA_run3,Multi Most Common in Window Test,1.6412032365738563,0.8804484259944704
+fixed_1nA_run3,Lag Prediction Test,1.500281161666816,0.19420411608304863
+fixed_1nA_run3,Multi Markov Model with Counting Test (MultiMMC),1.5002503202478186,0.25834727807556196
+fixed_1nA_run3,LZ78Y Test,1.4997867846147495,0.6515538833265567
+fixed_1nA_run4,Most Common Value,2.6374036404773955,0.8410025119937271
+fixed_1nA_run4,Collision Test (for bit strings only),,1.0
+fixed_1nA_run4,Markov Test (for bit strings only),,0.5784733290615244
+fixed_1nA_run4,Compression Test (for bit strings only),,0.1385996003886297
+fixed_1nA_run4,T-Tuple Test,0.7754988487930171,0.13032230850281556
+fixed_1nA_run4,LRS Test,1.0663987136833877,0.15519721781609405
+fixed_1nA_run4,Multi Most Common in Window Test,0.8292328357935096,0.8635135685171503
+fixed_1nA_run4,Lag Prediction Test,0.8746373196932864,0.11177870947837694
+fixed_1nA_run4,Multi Markov Model with Counting Test (MultiMMC),0.8746184977482947,0.11177840982723658
+fixed_1nA_run4,LZ78Y Test,0.8743356090667246,0.3602922415221847
+fixed_1nA_run5,Most Common Value,2.8513396432000384,0.9366022966481807
+fixed_1nA_run5,Collision Test (for bit strings only),,1.0
+fixed_1nA_run5,Markov Test (for bit strings only),,0.4320581950218232
+fixed_1nA_run5,Compression Test (for bit strings only),,0.12039658562999082
+fixed_1nA_run5,T-Tuple Test,1.5301577721554638,0.1628966022795843
+fixed_1nA_run5,LRS Test,1.6880465351909337,0.23559937107613876
+fixed_1nA_run5,Multi Most Common in Window Test,1.2743062527909574,0.9552323772904169
+fixed_1nA_run5,Lag Prediction Test,1.3794169705093426,0.17814012539267768
+fixed_1nA_run5,Multi Markov Model with Counting Test (MultiMMC),1.3793884214571526,0.17813966731194453
+fixed_1nA_run5,LZ78Y Test,1.3789593390668418,0.17102187010963601
+fixed_1nA_run6,Most Common Value,3.2032351311432166,0.9432722944996251
+fixed_1nA_run6,Collision Test (for bit strings only),,1.0
+fixed_1nA_run6,Markov Test (for bit strings only),,0.7149475816487744
+fixed_1nA_run6,Compression Test (for bit strings only),,0.19515403369302978
+fixed_1nA_run6,T-Tuple Test,1.603695860452811,0.2506241023842212
+fixed_1nA_run6,LRS Test,2.2306430745487584,0.3209999338971918
+fixed_1nA_run6,Multi Most Common in Window Test,2.285071983648878,0.9426331753160699
+fixed_1nA_run6,Lag Prediction Test,1.9365238549815442,0.2686858849347788
+fixed_1nA_run6,Multi Markov Model with Counting Test (MultiMMC),2.025165444087922,0.26868521768663456
+fixed_1nA_run6,LZ78Y Test,2.0245538187906655,0.509907683895375
+fixed_1nA_run7,Most Common Value,3.0695603136257974,0.9680289231990865
+fixed_1nA_run7,Collision Test (for bit strings only),,1.0
+fixed_1nA_run7,Markov Test (for bit strings only),,0.5327380353817746
+fixed_1nA_run7,Compression Test (for bit strings only),,0.12909167001177257
+fixed_1nA_run7,T-Tuple Test,1.5774119741173247,0.20186923799474207
+fixed_1nA_run7,LRS Test,1.8151292720715353,0.2633301520421419
+fixed_1nA_run7,Multi Most Common in Window Test,1.6824805647578422,0.9171820434966922
+fixed_1nA_run7,Lag Prediction Test,1.4572263113536057,0.2132939105756068
+fixed_1nA_run7,Multi Markov Model with Counting Test (MultiMMC),1.4926141304947484,0.20042209878030334
+fixed_1nA_run7,LZ78Y Test,1.4934360553169483,0.27279942165993526
+fixed_1nA_run8,Most Common Value,2.748889780336136,0.9211040672445434
+fixed_1nA_run8,Collision Test (for bit strings only),,1.0
+fixed_1nA_run8,Markov Test (for bit strings only),,0.5538292927389943
+fixed_1nA_run8,Compression Test (for bit strings only),,0.12226287194410473
+fixed_1nA_run8,T-Tuple Test,1.4633895365279068,0.20547542040533462
+fixed_1nA_run8,LRS Test,1.45134477074626,0.2088410485287449
+fixed_1nA_run8,Multi Most Common in Window Test,1.8200008715081102,0.9345200229655255
+fixed_1nA_run8,Lag Prediction Test,1.1082514412711564,0.14355270755984267
+fixed_1nA_run8,Multi Markov Model with Counting Test (MultiMMC),1.1082280814569325,0.1423395492814167
+fixed_1nA_run8,LZ78Y Test,1.1078769906918884,0.3054535016178923
+fixed_2nA_pooled,Most Common Value,3.181406890879428,0.887610044540581
+fixed_2nA_pooled,Collision Test (for bit strings only),,1.0
+fixed_2nA_pooled,Markov Test (for bit strings only),,0.5652943641615583
+fixed_2nA_pooled,Compression Test (for bit strings only),,0.21564152318229043
+fixed_2nA_pooled,T-Tuple Test,0.43403521944612977,0.0714032723589579
+fixed_2nA_pooled,LRS Test,0.7200532506305485,0.11498653515098332
+fixed_2nA_pooled,Multi Most Common in Window Test,0.5228568089867924,0.8316784394144775
+fixed_2nA_pooled,Lag Prediction Test,0.5379857867720123,0.0777785757666678
+fixed_2nA_pooled,Multi Markov Model with Counting Test (MultiMMC),0.5379844788760179,0.076821522163908
+fixed_2nA_pooled,LZ78Y Test,0.5379648557299729,0.5610061301460446
+fixed_2nA_run1,Most Common Value,2.059014919630504,0.7370450182550476
+fixed_2nA_run1,Collision Test (for bit strings only),,1.0
+fixed_2nA_run1,Markov Test (for bit strings only),,0.5835543564602117
+fixed_2nA_run1,Compression Test (for bit strings only),,0.26963391911186885
+fixed_2nA_run1,T-Tuple Test,0.6398647946571391,0.12308433985090785
+fixed_2nA_run1,LRS Test,1.0898329511659228,0.1842405392966623
+fixed_2nA_run1,Multi Most Common in Window Test,,0.7505767094932367
+fixed_2nA_run1,Lag Prediction Test,0.9536558986243963,0.1395394680323964
+fixed_2nA_run1,Multi Markov Model with Counting Test (MultiMMC),0.9536280079347281,0.13953888734336967
+fixed_2nA_run1,LZ78Y Test,0.953208539830457,0.5879282532259056
+fixed_2nA_run2,Most Common Value,1.8655337041293654,0.6184699044098628
+fixed_2nA_run2,Collision Test (for bit strings only),,1.0
+fixed_2nA_run2,Markov Test (for bit strings only),,0.7236994603241237
+fixed_2nA_run2,Compression Test (for bit strings only),,0.19827678038334284
+fixed_2nA_run2,T-Tuple Test,0.433663978841659,0.0654003386666511
+fixed_2nA_run2,LRS Test,0.5546782129246808,0.09136936562893634
+fixed_2nA_run2,Multi Most Common in Window Test,0.5870417057956887,0.6135611716754233
+fixed_2nA_run2,Lag Prediction Test,0.4521792043424495,0.06538986672265545
+fixed_2nA_run2,Multi Markov Model with Counting Test (MultiMMC),0.4521688442499952,0.06538965306042317
+fixed_2nA_run2,LZ78Y Test,0.4520131333700055,0.6190077096054792
+fixed_2nA_run3,Most Common Value,1.643919126519464,0.8390547394666783
+fixed_2nA_run3,Collision Test (for bit strings only),,1.0
+fixed_2nA_run3,Markov Test (for bit strings only),,0.6354584863048193
+fixed_2nA_run3,Compression Test (for bit strings only),,0.2555511305471873
+fixed_2nA_run3,T-Tuple Test,0.5322766367155083,0.1049935737065125
+fixed_2nA_run3,LRS Test,0.5915699910739213,0.09736921323451501
+fixed_2nA_run3,Multi Most Common in Window Test,0.8292328357961243,0.8624864906932134
+fixed_2nA_run3,Lag Prediction Test,0.4801307579203606,0.06947783836273264
+fixed_2nA_run3,Multi Markov Model with Counting Test (MultiMMC),0.48011982318576396,0.0697882926199171
+fixed_2nA_run3,LZ78Y Test,0.47995547569601316,0.624328699280812
+fixed_2nA_run4,Most Common Value,1.9313594967203334,0.826973937742752
+fixed_2nA_run4,Collision Test (for bit strings only),,1.0
+fixed_2nA_run4,Markov Test (for bit strings only),,0.5174071637990494
+fixed_2nA_run4,Compression Test (for bit strings only),,0.19364159866044137
+fixed_2nA_run4,T-Tuple Test,0.28371463420065807,0.05590550179600562
+fixed_2nA_run4,LRS Test,0.5405012768798557,0.09032582170352269
+fixed_2nA_run4,Multi Most Common in Window Test,0.43870716654806347,0.8221351785729213
+fixed_2nA_run4,Lag Prediction Test,0.4521792043442622,0.06538986672225976
+fixed_2nA_run4,Multi Markov Model with Counting Test (MultiMMC),0.4521688442498357,0.06457271499690813
+fixed_2nA_run4,LZ78Y Test,0.4520131333704043,0.5083959315395625
+fixed_2nA_run5,Most Common Value,1.904116530468206,0.9301709856722323
+fixed_2nA_run5,Collision Test (for bit strings only),,1.0
+fixed_2nA_run5,Markov Test (for bit strings only),,0.3702212723286647
+fixed_2nA_run5,Compression Test (for bit strings only),,0.17891971993940312
+fixed_2nA_run5,T-Tuple Test,0.5228028598350847,0.09345844858083131
+fixed_2nA_run5,LRS Test,0.8873879038758374,0.14431664873929065
+fixed_2nA_run5,Multi Most Common in Window Test,0.7190597246416179,0.8928431701387057
+fixed_2nA_run5,Lag Prediction Test,0.7535516108735667,0.109721788459011
+fixed_2nA_run5,Multi Markov Model with Counting Test (MultiMMC),0.7535351737113668,0.10898623988450844
+fixed_2nA_run5,LZ78Y Test,0.7532881272546877,0.35452468415897376
+fixed_2nA_run6,Most Common Value,2.2636176524658675,0.9416207140000293
+fixed_2nA_run6,Collision Test (for bit strings only),,1.0
+fixed_2nA_run6,Markov Test (for bit strings only),,0.6813304921632787
+fixed_2nA_run6,Compression Test (for bit strings only),,0.27105783100422914
+fixed_2nA_run6,T-Tuple Test,0.9035831622632678,0.15915043782576951
+fixed_2nA_run6,LRS Test,1.4166122106776098,0.23265622416811432
+fixed_2nA_run6,Multi Most Common in Window Test,1.498354475738282,0.8804555226471238
+fixed_2nA_run6,Lag Prediction Test,1.2390192647217246,0.18989803501518618
+fixed_2nA_run6,Multi Markov Model with Counting Test (MultiMMC),1.2683202342967577,0.1920332469232008
+fixed_2nA_run6,LZ78Y Test,1.2648202163232014,0.6630213709601066
+fixed_2nA_run7,Most Common Value,2.234271837042417,0.9614661671149783
+fixed_2nA_run7,Collision Test (for bit strings only),,1.0
+fixed_2nA_run7,Markov Test (for bit strings only),,0.4851086565458515
+fixed_2nA_run7,Compression Test (for bit strings only),,0.1867619516388833
+fixed_2nA_run7,T-Tuple Test,0.6421095568041919,0.0944620123301305
+fixed_2nA_run7,LRS Test,0.8343729490237222,0.13650101006932971
+fixed_2nA_run7,Multi Most Common in Window Test,0.6338431597045929,0.8655114502542823
+fixed_2nA_run7,Lag Prediction Test,0.660925124043702,0.09603753819462797
+fixed_2nA_run7,Multi Markov Model with Counting Test (MultiMMC),0.6609105302358906,0.09546676597239052
+fixed_2nA_run7,LZ78Y Test,0.6606911884898695,0.46779200408440647
+fixed_2nA_run8,Most Common Value,1.9286111931489422,0.907356230351182
+fixed_2nA_run8,Collision Test (for bit strings only),,1.0
+fixed_2nA_run8,Markov Test (for bit strings only),,0.5030709482577549
+fixed_2nA_run8,Compression Test (for bit strings only),,0.17961607583129088
+fixed_2nA_run8,T-Tuple Test,0.4539524464725142,0.07667087813730843
+fixed_2nA_run8,LRS Test,0.6744760128513783,0.11056289096486975
+fixed_2nA_run8,Multi Most Common in Window Test,0.5464225383425547,0.8665212051451532
+fixed_2nA_run8,Lag Prediction Test,0.5668309488807456,0.08218934419544302
+fixed_2nA_run8,Multi Markov Model with Counting Test (MultiMMC),0.566818248013803,0.08218908166861073
+fixed_2nA_run8,LZ78Y Test,0.5666273563621566,0.4874211452068261
+fixed_4nA_pooled,Most Common Value,2.2906162218019595,0.8736284485914029
+fixed_4nA_pooled,Collision Test (for bit strings only),,1.0
+fixed_4nA_pooled,Markov Test (for bit strings only),,0.4943739929043429
+fixed_4nA_pooled,Compression Test (for bit strings only),,0.02097709112301727
+fixed_4nA_pooled,T-Tuple Test,0.08323189948927666,0.015382104692104413
+fixed_4nA_pooled,LRS Test,0.15644644930801976,0.028127965296992352
+fixed_4nA_pooled,Multi Most Common in Window Test,0.12308018309443405,0.8393605190095965
+fixed_4nA_pooled,Lag Prediction Test,0.12402142969008881,0.020760176785642407
+fixed_4nA_pooled,Multi Markov Model with Counting Test (MultiMMC),0.12402108875705799,0.020734239653002726
+fixed_4nA_pooled,LZ78Y Test,0.12401597345480868,0.032553324552497445
+fixed_4nA_run1,Most Common Value,1.16867355272091,0.7000464266222342
+fixed_4nA_run1,Collision Test (for bit strings only),,1.0
+fixed_4nA_run1,Markov Test (for bit strings only),,0.5441694017450789
+fixed_4nA_run1,Compression Test (for bit strings only),,0.03661990000648103
+fixed_4nA_run1,T-Tuple Test,0.27505280587774444,0.05741247343048234
+fixed_4nA_run1,LRS Test,0.5582697576482593,0.10819296701811132
+fixed_4nA_run1,Multi Most Common in Window Test,,0.7145441170742128
+fixed_4nA_run1,Lag Prediction Test,0.6181106545573503,0.10538951815603204
+fixed_4nA_run1,Multi Markov Model with Counting Test (MultiMMC),0.6180918126754087,0.10538898438490894
+fixed_4nA_run1,LZ78Y Test,0.6178084335711818,0.4500588967160688
+fixed_4nA_run2,Most Common Value,1.0931078442596744,0.5602718929844646
+fixed_4nA_run2,Collision Test (for bit strings only),,1.0
+fixed_4nA_run2,Markov Test (for bit strings only),,0.6338989640926682
+fixed_4nA_run2,Compression Test (for bit strings only),,0.013503922804527646
+fixed_4nA_run2,T-Tuple Test,0.049471900960681645,0.011710074636976125
+fixed_4nA_run2,LRS Test,0.10424833553283862,0.020688582025167053
+fixed_4nA_run2,Multi Most Common in Window Test,0.10050481230774555,0.5560956880393363
+fixed_4nA_run2,Lag Prediction Test,0.1014464760919781,0.01698305988033519
+fixed_4nA_run2,Multi Markov Model with Counting Test (MultiMMC),0.10144370584483284,0.016961293868153985
+fixed_4nA_run2,LZ78Y Test,0.10140206717504183,0.5604902970863719
+fixed_4nA_run3,Most Common Value,0.8925345485767274,0.8307302561398677
+fixed_4nA_run3,Collision Test (for bit strings only),,1.0
+fixed_4nA_run3,Markov Test (for bit strings only),,0.5402344527497978
+fixed_4nA_run3,Compression Test (for bit strings only),,0.03029763679645336
+fixed_4nA_run3,T-Tuple Test,0.2451082179833972,0.053373866255032855
+fixed_4nA_run3,LRS Test,0.3828239649129613,0.07367307127227192
+fixed_4nA_run3,Multi Most Common in Window Test,0.46509082434245574,0.8483768983180896
+fixed_4nA_run3,Lag Prediction Test,0.4801307579195777,0.08102767325708375
+fixed_4nA_run3,Multi Markov Model with Counting Test (MultiMMC),0.465744882152144,0.08060865760088472
+fixed_4nA_run3,LZ78Y Test,0.4655849711743062,0.4279142589679224
+fixed_4nA_run4,Most Common Value,1.2827802397529184,0.8040930488247613
+fixed_4nA_run4,Collision Test (for bit strings only),,1.0
+fixed_4nA_run4,Markov Test (for bit strings only),,0.3988479559928221
+fixed_4nA_run4,Compression Test (for bit strings only),,0.01622687113716206
+fixed_4nA_run4,T-Tuple Test,0.05155727517877347,0.012170164706212691
+fixed_4nA_run4,LRS Test,0.10808117317775308,0.02139255369805963
+fixed_4nA_run4,Multi Most Common in Window Test,0.10364694218753571,0.8614504737130582
+fixed_4nA_run4,Lag Prediction Test,0.10463936988814025,0.017496739193906905
+fixed_4nA_run4,Multi Markov Model with Counting Test (MultiMMC),0.10463652477386476,0.01745083340694056
+fixed_4nA_run4,LZ78Y Test,0.10459376089122997,0.03753519912386177
+fixed_4nA_run5,Most Common Value,1.047097849287467,0.9215434097580489
+fixed_4nA_run5,Collision Test (for bit strings only),,1.0
+fixed_4nA_run5,Markov Test (for bit strings only),,0.29635740252523335
+fixed_4nA_run5,Compression Test (for bit strings only),,0.015111362289719397
+fixed_4nA_run5,T-Tuple Test,0.07999850167626275,0.015366730860402057
+fixed_4nA_run5,LRS Test,0.16867453307091662,0.031724997434446796
+fixed_4nA_run5,Multi Most Common in Window Test,0.15967362541127308,1.0
+fixed_4nA_run5,Lag Prediction Test,0.1617827569180817,0.02714555638497599
+fixed_4nA_run5,Multi Markov Model with Counting Test (MultiMMC),0.161778601997075,0.027145440307312942
+fixed_4nA_run5,LZ78Y Test,0.1617161522660797,0.026882737296610865
+fixed_4nA_run6,Most Common Value,1.4802989754156062,0.9358386245009178
+fixed_4nA_run6,Collision Test (for bit strings only),,1.0
+fixed_4nA_run6,Markov Test (for bit strings only),,0.675274888930435
+fixed_4nA_run6,Compression Test (for bit strings only),,0.03027332029541287
+fixed_4nA_run6,T-Tuple Test,0.2528366287046028,0.04876907426760297
+fixed_4nA_run6,LRS Test,0.4617515839144882,0.0854855472892681
+fixed_4nA_run6,Multi Most Common in Window Test,0.4150364329507917,0.923215272685818
+fixed_4nA_run6,Lag Prediction Test,0.415636467642515,0.07003922150669725
+fixed_4nA_run6,Multi Markov Model with Counting Test (MultiMMC),0.42716428716311294,0.06972157919783323
+fixed_4nA_run6,LZ78Y Test,0.41548250945118603,0.0684750661597334
+fixed_4nA_run7,Most Common Value,1.566585819685275,0.943491973242847
+fixed_4nA_run7,Collision Test (for bit strings only),,1.0
+fixed_4nA_run7,Markov Test (for bit strings only),,0.3961236478096102
+fixed_4nA_run7,Compression Test (for bit strings only),,0.013906539212254895
+fixed_4nA_run7,T-Tuple Test,0.08250438941448797,0.019192624290169956
+fixed_4nA_run7,LRS Test,0.15909109228049167,0.03105624485957266
+fixed_4nA_run7,Multi Most Common in Window Test,0.14467429046992142,0.9271244618754982
+fixed_4nA_run7,Lag Prediction Test,0.1464454461715365,0.024471278414503715
+fixed_4nA_run7,Multi Markov Model with Counting Test (MultiMMC),0.14644163793257803,0.024514532683649302
+fixed_4nA_run7,LZ78Y Test,0.14638439867949996,0.040688657739040256
+fixed_4nA_run8,Most Common Value,0.9752655497616097,0.8929425451260573
+fixed_4nA_run8,Collision Test (for bit strings only),,1.0
+fixed_4nA_run8,Markov Test (for bit strings only),,0.4376667174672084
+fixed_4nA_run8,Compression Test (for bit strings only),,0.010533905049071967
+fixed_4nA_run8,T-Tuple Test,0.1470169553984095,0.026232441820181727
+fixed_4nA_run8,LRS Test,0.24240761693399296,0.04701659644929104
+fixed_4nA_run8,Multi Most Common in Window Test,0.22230342417446436,1.0
+fixed_4nA_run8,Lag Prediction Test,0.2192668963344795,0.036773763076350725
+fixed_4nA_run8,Multi Markov Model with Counting Test (MultiMMC),0.21926146595946214,0.035948762178805646
+fixed_4nA_run8,LZ78Y Test,0.21589664468596959,0.04438617791814679
+quantile_k2_pooled,Most Common Value,0.6778552393553201,
+quantile_k2_pooled,Collision Test (for bit strings only),0.031688495365120035,
+quantile_k2_pooled,Markov Test (for bit strings only),0.0688236212028905,
+quantile_k2_pooled,Compression Test (for bit strings only),0.026018086644978233,
+quantile_k2_pooled,T-Tuple Test,0.0002935200647397058,
+quantile_k2_pooled,LRS Test,0.0019954186042170853,
+quantile_k2_pooled,Multi Most Common in Window Test,0.0017788022242941348,
+quantile_k2_pooled,Lag Prediction Test,0.0017797176550081771,
+quantile_k2_pooled,Multi Markov Model with Counting Test (MultiMMC),0.0017797080394572485,
+quantile_k2_pooled,LZ78Y Test,0.001779563760368668,
+quantile_k2_run1,Most Common Value,0.23070982558900188,
+quantile_k2_run1,Collision Test (for bit strings only),0.04624897220903315,
+quantile_k2_run1,Markov Test (for bit strings only),0.08417932486673367,
+quantile_k2_run1,Compression Test (for bit strings only),,
+quantile_k2_run1,T-Tuple Test,0.015040943436587165,
+quantile_k2_run1,LRS Test,0.03830627480902167,
+quantile_k2_run1,Multi Most Common in Window Test,,
+quantile_k2_run1,Lag Prediction Test,0.04616161098103363,
+quantile_k2_run1,Multi Markov Model with Counting Test (MultiMMC),0.046159594169464864,
+quantile_k2_run1,LZ78Y Test,0.04612925482706743,
+quantile_k2_run2,Most Common Value,0.017838377989685263,
+quantile_k2_run2,Collision Test (for bit strings only),0.005156012716871646,
+quantile_k2_run2,Markov Test (for bit strings only),0.010197400242979882,
+quantile_k2_run2,Compression Test (for bit strings only),,
+quantile_k2_run2,T-Tuple Test,-0.0,
+quantile_k2_run2,LRS Test,0.0005453235552222814,
+quantile_k2_run2,Multi Most Common in Window Test,0.0026749154240086996,
+quantile_k2_run2,Lag Prediction Test,0.002697967875615893,
+quantile_k2_run2,Multi Markov Model with Counting Test (MultiMMC),0.002697624158254718,
+quantile_k2_run2,LZ78Y Test,0.002692444073977289,
+quantile_k2_run3,Most Common Value,0.31547446083628117,
+quantile_k2_run3,Collision Test (for bit strings only),0.09522226170943093,
+quantile_k2_run3,Markov Test (for bit strings only),0.15583494055052494,
+quantile_k2_run3,Compression Test (for bit strings only),,
+quantile_k2_run3,T-Tuple Test,0.008088671334442934,
+quantile_k2_run3,LRS Test,0.021967243112975293,
+quantile_k2_run3,Multi Most Common in Window Test,0.02645870085675144,
+quantile_k2_run3,Lag Prediction Test,0.026579654120210485,
+quantile_k2_run3,Multi Markov Model with Counting Test (MultiMMC),0.0265787305912091,
+quantile_k2_run3,LZ78Y Test,0.02656484704960627,
+quantile_k2_run4,Most Common Value,0.922231499112679,
+quantile_k2_run4,Collision Test (for bit strings only),0.08437482882864171,
+quantile_k2_run4,Markov Test (for bit strings only),0.20994119480303808,
+quantile_k2_run4,Compression Test (for bit strings only),,
+quantile_k2_run4,T-Tuple Test,0.020334331573568246,
+quantile_k2_run4,LRS Test,0.05040369100720598,
+quantile_k2_run4,Multi Most Common in Window Test,0.05859128850676655,
+quantile_k2_run4,Lag Prediction Test,0.05897866479959773,
+quantile_k2_run4,Multi Markov Model with Counting Test (MultiMMC),0.05897691502336264,
+quantile_k2_run4,LZ78Y Test,0.05895061355886545,
+quantile_k2_run5,Most Common Value,0.031567120364050995,
+quantile_k2_run5,Collision Test (for bit strings only),0.009745728514072894,
+quantile_k2_run5,Markov Test (for bit strings only),0.017332457878280628,
+quantile_k2_run5,Compression Test (for bit strings only),,
+quantile_k2_run5,T-Tuple Test,-0.0,
+quantile_k2_run5,LRS Test,0.0014907734115840248,
+quantile_k2_run5,Multi Most Common in Window Test,0.003804758445283651,
+quantile_k2_run5,Lag Prediction Test,0.003827903847985473,
+quantile_k2_run5,Multi Markov Model with Counting Test (MultiMMC),0.003827570484418541,
+quantile_k2_run5,LZ78Y Test,0.0038225513838336493,
+quantile_k2_run6,Most Common Value,0.005086213555620273,
+quantile_k2_run6,Collision Test (for bit strings only),-0.0,
+quantile_k2_run6,Markov Test (for bit strings only),0.001838198704859074,
+quantile_k2_run6,Compression Test (for bit strings only),,
+quantile_k2_run6,T-Tuple Test,-0.0,
+quantile_k2_run6,LRS Test,-0.0,
+quantile_k2_run6,Multi Most Common in Window Test,0.0016704828009800091,
+quantile_k2_run6,Lag Prediction Test,0.0006566622391554601,
+quantile_k2_run6,Multi Markov Model with Counting Test (MultiMMC),0.0010889739383328322,
+quantile_k2_run6,LZ78Y Test,0.0004528260032121113,
+quantile_k2_run7,Most Common Value,0.022753939550514492,
+quantile_k2_run7,Collision Test (for bit strings only),0.00434306461247377,
+quantile_k2_run7,Markov Test (for bit strings only),0.009922665935763377,
+quantile_k2_run7,Compression Test (for bit strings only),,
+quantile_k2_run7,T-Tuple Test,-0.0,
+quantile_k2_run7,LRS Test,0.0013762300272105472,
+quantile_k2_run7,Multi Most Common in Window Test,0.0036669822216157176,
+quantile_k2_run7,Lag Prediction Test,0.003689974429208937,
+quantile_k2_run7,Multi Markov Model with Counting Test (MultiMMC),0.0036896417770409555,
+quantile_k2_run7,LZ78Y Test,0.0036846329796572626,
+quantile_k4_pooled,Most Common Value,1.3427615369309123,0.837179431502567
+quantile_k4_pooled,Collision Test (for bit strings only),,0.23193636716949723
+quantile_k4_pooled,Markov Test (for bit strings only),,0.49585847673000005
+quantile_k4_pooled,Compression Test (for bit strings only),,0.036190917755806414
+quantile_k4_pooled,T-Tuple Test,0.003369491076178838,0.0016848540585865514
+quantile_k4_pooled,LRS Test,0.009474456503888484,0.005212789278844129
+quantile_k4_pooled,Multi Most Common in Window Test,0.007929507120460245,0.003965850174952276
+quantile_k4_pooled,Lag Prediction Test,0.007936413055659628,0.003968835894593293
+quantile_k4_pooled,Multi Markov Model with Counting Test (MultiMMC),0.00793638288871006,0.0039688283518381174
+quantile_k4_pooled,LZ78Y Test,0.007935930267114253,0.00396745581221527
+quantile_k4_run1,Most Common Value,0.4525804800905477,0.28112359808027587
+quantile_k4_run1,Collision Test (for bit strings only),,0.11741882443677958
+quantile_k4_run1,Markov Test (for bit strings only),,0.18201518461203198
+quantile_k4_run1,Compression Test (for bit strings only),,0.027509643278904636
+quantile_k4_run1,T-Tuple Test,0.030080527676347835,0.01508360159970128
+quantile_k4_run1,LRS Test,0.0704841683229312,0.039131417609865785
+quantile_k4_run1,Multi Most Common in Window Test,,0.04058308929589051
+quantile_k4_run1,Lag Prediction Test,0.08166518751183477,0.04089893054972993
+quantile_k4_run1,Multi Markov Model with Counting Test (MultiMMC),0.08166197712982498,0.04089812694402042
+quantile_k4_run1,LZ78Y Test,0.08161368741654836,0.040620101470562824
+quantile_k4_run2,Most Common Value,0.07030207648111217,0.03694683207954175
+quantile_k4_run2,Collision Test (for bit strings only),,0.02409909166262008
+quantile_k4_run2,Markov Test (for bit strings only),,0.037398977124813236
+quantile_k4_run2,Compression Test (for bit strings only),,0.023593870885339648
+quantile_k4_run2,T-Tuple Test,0.000771028746544585,0.00038476089309229705
+quantile_k4_run2,LRS Test,0.010084428263134895,0.005881888165677931
+quantile_k4_run2,Multi Most Common in Window Test,0.013674829557207065,0.006848820862628593
+quantile_k4_run2,Lag Prediction Test,0.013729792798356651,0.006867267126901423
+quantile_k4_run2,Multi Markov Model with Counting Test (MultiMMC),0.013729216917291053,0.006867123134954066
+quantile_k4_run2,LZ78Y Test,0.013720557853033739,0.006855477061189619
+quantile_k4_run3,Most Common Value,0.7833631993880904,0.4130533554152663
+quantile_k4_run3,Collision Test (for bit strings only),,0.2583111908080428
+quantile_k4_run3,Markov Test (for bit strings only),,0.3655220944810521
+quantile_k4_run3,Compression Test (for bit strings only),,0.12183831567862381
+quantile_k4_run3,T-Tuple Test,0.055618976179816,0.026936688281711033
+quantile_k4_run3,LRS Test,0.11538564234629485,0.0579646926989631
+quantile_k4_run3,Multi Most Common in Window Test,0.10961450591026446,0.054965324230259335
+quantile_k4_run3,Lag Prediction Test,0.11070684220396876,0.055466799251059705
+quantile_k4_run3,Multi Markov Model with Counting Test (MultiMMC),0.11070385539438991,0.055696349216579316
+quantile_k4_run3,LZ78Y Test,0.11065896188993325,0.05499965464462094
+quantile_k4_run4,Most Common Value,1.2486161035640106,0.9233393474599241
+quantile_k4_run4,Collision Test (for bit strings only),,1.0
+quantile_k4_run4,Markov Test (for bit strings only),,0.43912889828439033
+quantile_k4_run4,Compression Test (for bit strings only),,0.03392074798568255
+quantile_k4_run4,T-Tuple Test,0.09694215418678812,0.05217271987813915
+quantile_k4_run4,LRS Test,0.19788455440151445,0.10416989739960916
+quantile_k4_run4,Multi Most Common in Window Test,0.2063452174066756,0.11899337941637131
+quantile_k4_run4,Lag Prediction Test,0.20968636125830659,0.10599589560907562
+quantile_k4_run4,Multi Markov Model with Counting Test (MultiMMC),0.20968114116908548,0.10369908280552598
+quantile_k4_run4,LZ78Y Test,0.2096026823821992,0.10519913050838978
+quantile_k4_run5,Most Common Value,0.8138594012671183,0.4652980949426838
+quantile_k4_run5,Collision Test (for bit strings only),,0.6871454390216387
+quantile_k4_run5,Markov Test (for bit strings only),,0.6822394646848805
+quantile_k4_run5,Compression Test (for bit strings only),,0.011414313207991333
+quantile_k4_run5,T-Tuple Test,0.006063099108597042,0.0030317413533148536
+quantile_k4_run5,LRS Test,0.017818505110270777,0.010128069991765973
+quantile_k4_run5,Multi Most Common in Window Test,0.022079193200467202,0.011057879089163067
+quantile_k4_run5,Lag Prediction Test,0.022174880242780717,0.011093113063296288
+quantile_k4_run5,Multi Markov Model with Counting Test (MultiMMC),0.022174074360603323,0.01109291153066113
+quantile_k4_run5,LZ78Y Test,0.022161958897185745,0.02010769839597559
+quantile_k4_run6,Most Common Value,0.1023203243601523,0.050080526061717125
+quantile_k4_run6,Collision Test (for bit strings only),,0.03558538740491327
+quantile_k4_run6,Markov Test (for bit strings only),,0.06009594838984203
+quantile_k4_run6,Compression Test (for bit strings only),,0.0033629903413419197
+quantile_k4_run6,T-Tuple Test,0.001683281045883456,0.0008412993204773901
+quantile_k4_run6,LRS Test,0.010822138775176095,0.006291767659101351
+quantile_k4_run6,Multi Most Common in Window Test,0.014491517840059264,0.007257777603679169
+quantile_k4_run6,Lag Prediction Test,0.014549977303945347,0.0072776210572751505
+quantile_k4_run6,Multi Markov Model with Counting Test (MultiMMC),0.014549378879208366,0.0072774714261504845
+quantile_k4_run6,LZ78Y Test,0.014540381057879212,0.007264693655749154
+quantile_k4_run7,Most Common Value,0.6539358278098759,0.28772338682994625
+quantile_k4_run7,Collision Test (for bit strings only),,0.2706240350858437
+quantile_k4_run7,Markov Test (for bit strings only),,0.38324493600405635
+quantile_k4_run7,Compression Test (for bit strings only),,0.0028066896874825394
+quantile_k4_run7,T-Tuple Test,0.0021050277661957243,0.0010538444286500824
+quantile_k4_run7,LRS Test,0.009194949531632007,0.005390339220263351
+quantile_k4_run7,Multi Most Common in Window Test,0.012685303949264403,0.006357470322928026
+quantile_k4_run7,Lag Prediction Test,0.012736169802155242,0.006374306604557731
+quantile_k4_run7,Multi Markov Model with Counting Test (MultiMMC),0.012735621247550875,0.006374169390896833
+quantile_k4_run7,LZ78Y Test,0.012727372794134722,0.00636381416720433
+quantile_k4_run8,Most Common Value,0.3006528537014147,
+quantile_k4_run8,Collision Test (for bit strings only),0.037386003142723626,
+quantile_k4_run8,Markov Test (for bit strings only),0.06588637669094093,
+quantile_k4_run8,Compression Test (for bit strings only),,
+quantile_k4_run8,T-Tuple Test,0.0014449092927241779,
+quantile_k4_run8,LRS Test,0.0098337292214676,
+quantile_k4_run8,Multi Most Common in Window Test,0.014470556725143587,
+quantile_k4_run8,Lag Prediction Test,0.013450272379026365,
+quantile_k4_run8,Multi Markov Model with Counting Test (MultiMMC),0.013468018585732495,
+quantile_k4_run8,LZ78Y Test,0.013739556366676453,
+quantile_k8_pooled,Most Common Value,2.0976897687234737,0.9443310353847557
+quantile_k8_pooled,Collision Test (for bit strings only),,0.8647741046079983
+quantile_k8_pooled,Markov Test (for bit strings only),,0.7485563755462927
+quantile_k8_pooled,Compression Test (for bit strings only),,0.05174215313307515
+quantile_k8_pooled,T-Tuple Test,0.012300750839766693,0.004102519812382306
+quantile_k8_pooled,LRS Test,0.03037469201113993,0.011508486008032845
+quantile_k8_pooled,Multi Most Common in Window Test,0.025858702377989862,0.00863111675689243
+quantile_k8_pooled,Lag Prediction Test,0.025910748896659983,0.00864734992783435
+quantile_k8_pooled,Multi Markov Model with Counting Test (MultiMMC),0.02586380129073633,0.008647340625435297
+quantile_k8_pooled,LZ78Y Test,0.025862548392581473,0.008631544186524433
+quantile_k8_run1,Most Common Value,0.6901155260907829,0.3213349076465408
+quantile_k8_run1,Collision Test (for bit strings only),,0.18074699714489217
+quantile_k8_run1,Markov Test (for bit strings only),,0.22647217045808515
+quantile_k8_run1,Compression Test (for bit strings only),,0.14913225755804357
+quantile_k8_run1,T-Tuple Test,0.04036867451446731,0.013341392479348747
+quantile_k8_run1,LRS Test,0.0877747435428312,0.031035055247660925
+quantile_k8_run1,Multi Most Common in Window Test,,0.030424838805301797
+quantile_k8_run1,Lag Prediction Test,0.09179021548636218,0.030670213966208268
+quantile_k8_run1,Multi Markov Model with Counting Test (MultiMMC),0.09178667466185399,0.030669819798158016
+quantile_k8_run1,LZ78Y Test,0.0917334153009572,0.030442940674951055
+quantile_k8_run2,Most Common Value,0.12745264858226002,0.05281268897628069
+quantile_k8_run2,Collision Test (for bit strings only),,0.036247237819851216
+quantile_k8_run2,Markov Test (for bit strings only),,0.04724055431717337
+quantile_k8_run2,Compression Test (for bit strings only),,0.01713421967713795
+quantile_k8_run2,T-Tuple Test,0.0031284476624296566,0.0010437717906710334
+quantile_k8_run2,LRS Test,0.015563912583162661,0.006465987787583107
+quantile_k8_run2,Multi Most Common in Window Test,0.020089171188574187,0.006715318349245769
+quantile_k8_run2,Lag Prediction Test,0.02017428184403061,0.006733255865595004
+quantile_k8_run2,Multi Markov Model with Counting Test (MultiMMC),0.020173529939533027,0.006733172251933245
+quantile_k8_run2,LZ78Y Test,0.020162225677779127,0.006719173338720151
+quantile_k8_run3,Most Common Value,1.608534053471407,0.5768278969132937
+quantile_k8_run3,Collision Test (for bit strings only),,1.0
+quantile_k8_run3,Markov Test (for bit strings only),,0.6267583406256247
+quantile_k8_run3,Compression Test (for bit strings only),,0.16222745897120242
+quantile_k8_run3,T-Tuple Test,0.05688879031979846,0.018323869701431454
+quantile_k8_run3,LRS Test,0.11763270746171693,0.04039058135885834
+quantile_k8_run3,Multi Most Common in Window Test,0.1347390763661749,0.03729108494255271
+quantile_k8_run3,Lag Prediction Test,0.11256394918648628,0.037625479189192464
+quantile_k8_run3,Multi Markov Model with Counting Test (MultiMMC),0.11256091915321777,0.03773077187115588
+quantile_k8_run3,LZ78Y Test,0.11251537599399601,0.03730654586821972
+quantile_k8_run4,Most Common Value,1.9258682801561549,0.9613617895247225
+quantile_k8_run4,Collision Test (for bit strings only),,1.0
+quantile_k8_run4,Markov Test (for bit strings only),,0.6881217254810911
+quantile_k8_run4,Compression Test (for bit strings only),,0.06676928684920333
+quantile_k8_run4,T-Tuple Test,0.2035344362717724,0.08322575949814774
+quantile_k8_run4,LRS Test,0.3665333371013054,0.13538576270884575
+quantile_k8_run4,Multi Most Common in Window Test,0.3330681661532368,0.33196179644376045
+quantile_k8_run4,Lag Prediction Test,0.3411140818416174,0.1145451764157525
+quantile_k8_run4,Multi Markov Model with Counting Test (MultiMMC),0.3411060360514875,0.11368127424053419
+quantile_k8_run4,LZ78Y Test,0.3409851081747457,0.6599370715748737
+quantile_k8_run5,Most Common Value,1.228512583180507,0.6136239412902071
+quantile_k8_run5,Collision Test (for bit strings only),,1.0
+quantile_k8_run5,Markov Test (for bit strings only),,0.6513146481556118
+quantile_k8_run5,Compression Test (for bit strings only),,0.03259663449748558
+quantile_k8_run5,T-Tuple Test,0.12418240683700023,0.04596886045561221
+quantile_k8_run5,LRS Test,0.21368405121802964,0.07885188144502286
+quantile_k8_run5,Multi Most Common in Window Test,0.18734839297087283,0.2811046456127132
+quantile_k8_run5,Lag Prediction Test,0.19015525035659833,0.06395075040566166
+quantile_k8_run5,Multi Markov Model with Counting Test (MultiMMC),0.1901504616309534,0.06395021422274012
+quantile_k8_run5,LZ78Y Test,0.19007848607985522,0.28119792997014703
+quantile_k8_run6,Most Common Value,0.7930487014663097,0.22363560475129798
+quantile_k8_run6,Collision Test (for bit strings only),,0.326608194599836
+quantile_k8_run6,Markov Test (for bit strings only),,0.2749770587949329
+quantile_k8_run6,Compression Test (for bit strings only),,0.027163034051295998
+quantile_k8_run6,T-Tuple Test,0.011324140635710175,0.003775861659406236
+quantile_k8_run6,LRS Test,0.028451034733453482,0.011252947142800203
+quantile_k8_run6,Multi Most Common in Window Test,0.033141550568933226,0.01107309975470376
+quantile_k8_run6,Lag Prediction Test,0.03330625649697328,0.01111277138298346
+quantile_k8_run6,Multi Markov Model with Counting Test (MultiMMC),0.03330515625865714,0.011112649052867114
+quantile_k8_run6,LZ78Y Test,0.03328861694782841,0.011078733662238261
+quantile_k8_run7,Most Common Value,1.3573714546586095,0.45705110839783175
+quantile_k8_run7,Collision Test (for bit strings only),,1.0
+quantile_k8_run7,Markov Test (for bit strings only),,0.6152087312838772
+quantile_k8_run7,Compression Test (for bit strings only),,0.025780651512558216
+quantile_k8_run7,T-Tuple Test,0.08716091638064541,0.02909625359626219
+quantile_k8_run7,LRS Test,0.18515993706654713,0.0665748946706563
+quantile_k8_run7,Multi Most Common in Window Test,0.18251694013576483,0.06116279508372797
+quantile_k8_run7,Lag Prediction Test,0.18519508560373668,0.061997666889112533
+quantile_k8_run7,Multi Markov Model with Counting Test (MultiMMC),0.18763937656634366,0.06282014619183508
+quantile_k8_run7,LZ78Y Test,0.18512008713909114,0.06118659802517801
+quantile_k8_run8,Most Common Value,0.8064784971100101,0.40406486931474456
+quantile_k8_run8,Collision Test (for bit strings only),,1.0
+quantile_k8_run8,Markov Test (for bit strings only),,0.5938937756560068
+quantile_k8_run8,Compression Test (for bit strings only),,0.022473184012831104
+quantile_k8_run8,T-Tuple Test,0.01700945316184448,0.005672485029474607
+quantile_k8_run8,LRS Test,0.03970206113548406,0.015290704847631344
+quantile_k8_run8,Multi Most Common in Window Test,0.057503387988781456,0.016047703527830665
+quantile_k8_run8,Lag Prediction Test,0.04455314758376004,0.014832613387392665
+quantile_k8_run8,Multi Markov Model with Counting Test (MultiMMC),0.04471787260534039,0.01485083122866445
+quantile_k8_run8,LZ78Y Test,0.04733376270690184,0.015129241710412694

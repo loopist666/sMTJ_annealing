@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-13",
+  "status": "既有数据的回顾性功能回放；不是新硬件实验或全盲确认",
+  "raw_window_s": [
+    10,
+    140
+  ],
+  "baseline": "causal 2 s EMA pre-update residual",
+  "probability_window_s": [
+    20,
+    140
+  ],
+  "probability_grid": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "gains_ohm": {
+    "quiet": 10000,
+    "active": 1000
+  },
+  "adc_bits": 16,
+  "adc_range_V": [
+    -2.5,
+    2.5
+  ],
+  "calibration_records": [
+    "Run3212",
+    "Run3217"
+  ],
+  "validation_records": [
+    "Run3213",
+    "Run3218"
+  ],
+  "evaluation_records": [
+    "Run3214",
+    "Run3219"
+  ],
+  "probability_method": "Existing validation-selected past_512; update every 8 samples; no future data",
+  "multiplication": "Pair evaluation records at equal sample index after window selection; truncate to common length; no shifts, shuffling, or tuning",
+  "same_stream_control": "Use Run3214 for both operands",
+  "software_control": "200 independent uniform PRNG pairs, seed 20261113, same N",
+  "caveats": [
+    "Two source branches were recorded sequentially on ONE device, not simultaneous independent ports",
+    "All probability pairs reuse the same traces; not 25 independent hardware replications",
+    "Neither physical entropy nor optimal hardware performance is inferred"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "canonical_device": "R4C4_R4C5_same_device",
+  "identity_basis": "Explicit user correction in this chat",
+  "cycle_pairs": 6,
+  "negative_more_active_pairs": 6,
+  "cycle_ratio_min": 2.010316302309938,
+  "cycle_ratio_max": 86.75417364502051,
+  "common_dt_s": 0.25,
+  "source_processing": "Completed-bin means followed by causal 2 s EMA residual; 10-140 s for primary.",
+  "voltage_sweep_native_sigma_ratio": 48770.73983744923,
+  "prepared_test_sigma_ratio": 16.063195628293585,
+  "compliance_limited_IT_records": 0,
+  "observed_IT_records": 35,
+  "observed_IV_records": 24,
+  "no_live_hardware_solves": true,
+  "actual_device_voltage_available": false
+}

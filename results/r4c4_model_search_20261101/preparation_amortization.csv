@@ -1,0 +1,4 @@
+jobs_per_preparation,seconds_per_job,device_proxy_J_per_job,operating_span_s,note
+1,101.07793428754663,4.597142041365164,73.23437500005821,Speculative reuse of a prepared mode. Stationarity/retention over the whole span and independent success trials are not established.
+5,78.8030868575559,2.6622179776185217,366.17187500029104,Speculative reuse of a prepared mode. Stationarity/retention over the whole span and independent success trials are not established.
+20,74.62655296443263,2.2994197156660263,1464.6875000011642,Speculative reuse of a prepared mode. Stationarity/retention over the whole span and independent success trials are not established.

@@ -1,0 +1,13 @@
+{
+  "workbooks": 9,
+  "IT": 46,
+  "IV": 24,
+  "main_IT": 42,
+  "light_IT": 4,
+  "all_sources_unchanged": true,
+  "attachment": {
+    "path": "[historical-local-path]",
+    "sha256": "99ee19a098b62cda5ef3c4f7c8ef41e613d5e801912d0cb3a29a1b32711daed0",
+    "identical_to_previous_report": true
+  }
+}

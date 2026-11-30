@@ -1,0 +1,6 @@
+{
+  "model": "hybrid_3",
+  "selection_rule": "Lowest mode-balanced validation one-step negative log likelihood, nats per sample; no model reselection from test. Generative diagnostics reported separately.",
+  "selected_before_solver_and_test_comparison": true,
+  "note": "All per-model test scores are disclosed but do not change this selection. Raw records were inspected previously."
+}

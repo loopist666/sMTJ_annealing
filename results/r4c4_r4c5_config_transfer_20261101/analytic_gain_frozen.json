@@ -1,0 +1,7 @@
+{
+  "mode": "cycle_positive",
+  "gain": 32,
+  "success": 0.41898148148148145,
+  "gap": 0.02857122878307011,
+  "scope": "Secondary control; selection uses original training instances and validation sources only. Same primary test instances reused. theta proportional to known energy_scale; physical mode stays fixed."
+}

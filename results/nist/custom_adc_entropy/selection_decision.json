@@ -1,0 +1,53 @@
+{
+  "global_winner": {
+    "candidate": "difference_quantile_k8",
+    "k": 8,
+    "method": "difference",
+    "threshold": "quantile",
+    "records": 8,
+    "valid_records": 8,
+    "worst_per_adc": 1.449048596620513,
+    "median_per_adc": 1.8824722191300287,
+    "worst_per_encoded_bit": 0.48348835547064367,
+    "median_per_second": 30.136491670986462
+  },
+  "best_by_k": [
+    {
+      "candidate": "difference_quantile_k2",
+      "k": 2,
+      "method": "difference",
+      "threshold": "quantile",
+      "records": 8,
+      "valid_records": 8,
+      "worst_per_adc": 0.58680246061224,
+      "median_per_adc": 0.6102620883466459,
+      "worst_per_encoded_bit": 0.5873760700556536,
+      "median_per_second": 9.769561847394673
+    },
+    {
+      "candidate": "difference_quantile_k4",
+      "k": 4,
+      "method": "difference",
+      "threshold": "quantile",
+      "records": 8,
+      "valid_records": 8,
+      "worst_per_adc": 0.7535282971377191,
+      "median_per_adc": 1.111497466903082,
+      "worst_per_encoded_bit": 0.3771324419692201,
+      "median_per_second": 17.793960871683232
+    },
+    {
+      "candidate": "difference_quantile_k8",
+      "k": 8,
+      "method": "difference",
+      "threshold": "quantile",
+      "records": 8,
+      "valid_records": 8,
+      "worst_per_adc": 1.449048596620513,
+      "median_per_adc": 1.8824722191300287,
+      "worst_per_encoded_bit": 0.48348835547064367,
+      "median_per_second": 30.136491670986462
+    }
+  ],
+  "chosen_before_holdout": true
+}

@@ -1,0 +1,17 @@
+method,controller_power_W,total_proxy_J,scope
+hybrid_restart_unconditional,0.0,4.597142041365164,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_unconditional,0.01,5.6083857800701065,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_unconditional,0.1,14.70957942841459,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_unconditional,1.0,105.72151591185943,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_ar,0.0,0.0,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_ar,0.01,0.0004043387481942773,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_ar,0.1,0.004043387481942773,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+hybrid_restart_ar,1.0,0.04043387481942773,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+restart,0.0,0.0,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+restart,0.01,0.00020000459160655738,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+restart,0.1,0.002000045916065574,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+restart,1.0,0.020000459160655737,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+physical_switch,0.0,7.805869324854715,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+physical_switch,0.01,9.095744069410278,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+physical_switch,0.1,20.704616770410354,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.
+physical_switch,1.0,136.79334378041108,Assumed average total compute/control power across runtime; instrument idle power and actual device voltage unavailable.

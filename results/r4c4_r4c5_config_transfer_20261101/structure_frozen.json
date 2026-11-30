@@ -1,0 +1,111 @@
+{
+  "fixed": "prepared_active",
+  "selector": [
+    {
+      "family": "p0.15_h3.0",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "p1.0_h3.0",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "p0.5_h3.0",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "p1.0_h1.0",
+      "method": "cycle_negative"
+    },
+    {
+      "family": "p0.15_h1.0",
+      "method": "cycle_negative"
+    },
+    {
+      "family": "p0.5_h1.0",
+      "method": "cycle_positive"
+    },
+    {
+      "family": "p1.0_h0.0",
+      "method": "prepared_active"
+    },
+    {
+      "family": "p0.5_h0.3",
+      "method": "prepared_active"
+    },
+    {
+      "family": "p0.15_h0.0",
+      "method": "prepared_active"
+    },
+    {
+      "family": "p0.5_h0.0",
+      "method": "prepared_active"
+    },
+    {
+      "family": "p1.0_h0.3",
+      "method": "prepared_active"
+    },
+    {
+      "family": "p0.15_h0.3",
+      "method": "prepared_active"
+    }
+  ],
+  "gainfixed": "gain_1",
+  "gainselector": [
+    {
+      "family": "p0.15_h3.0",
+      "method": "gain_0.0625"
+    },
+    {
+      "family": "p1.0_h3.0",
+      "method": "gain_0.25"
+    },
+    {
+      "family": "p0.5_h3.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p1.0_h1.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.15_h1.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.5_h1.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p1.0_h0.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.5_h0.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p1.0_h0.3",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.5_h0.3",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.15_h0.0",
+      "method": "gain_1"
+    },
+    {
+      "family": "p0.15_h0.3",
+      "method": "gain_1"
+    }
+  ],
+  "sa": {
+    "start": 3.0,
+    "endratio": 0.1,
+    "gap": 0.024387078866100587,
+    "success": 0.5824652777777778
+  },
+  "stage": "Frozen before test structural graphs are generated."
+}

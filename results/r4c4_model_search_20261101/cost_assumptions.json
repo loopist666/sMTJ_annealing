@@ -1,0 +1,17 @@
+{
+  "dt_s": 0.03575897216799717,
+  "read_samples": 2048,
+  "read_time_s": 73.23437500005821,
+  "prep_active_s": 17.84355928748842,
+  "prep_quiet_s": 17.83916279301051,
+  "prep_active_set_voltage_J": 2.1211872632814925,
+  "prep_quiet_set_voltage_J": 2.330911671862788,
+  "power_active_W": 0.029746781640180988,
+  "power_quiet_W": 0.050247545484187056,
+  "settling_s": 10,
+  "voltage_is_programmed": true,
+  "actual_device_voltage_available": false,
+  "system_power_measured": false,
+  "calibration_cost_amortized_excluded_for_software_surrogates": true,
+  "warning": "Optimistic per-run scenarios are not measured live hardware solves. Actual-source acquisition costs are separately tabulated; gaps have unknown energy."
+}

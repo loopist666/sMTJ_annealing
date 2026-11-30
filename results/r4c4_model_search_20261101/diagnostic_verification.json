@@ -1,0 +1,10 @@
+{
+  "matched_gate_parameters": {
+    "gain": 0.5,
+    "period": 128
+  },
+  "normalized_probabilities": true,
+  "earlier_R4C4_mode_rule": "Mode inferred from observed first 10 s current, scoring starts after that window; this is an out-of-protocol stress test.",
+  "earlier_runs": 14,
+  "event_counts_not_physical_flip_rates": true
+}

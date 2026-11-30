@@ -1,0 +1,31 @@
+{
+  "device_identity": "R4C4_R4C5_same_device; user corrected substrate position label",
+  "scope": "Exploratory retrospective source analysis, prospective new optimization instance split; no new hardware experiments.",
+  "dt_s": 0.25,
+  "ema_tau_s": 2,
+  "primary_window_s": [10,140],
+  "steps": 512,
+  "spins": 20,
+  "primary_modes": ["cycle_positive","cycle_negative","prepared_quiet","prepared_active"],
+  "splits": {
+    "cycle_train": [1,2], "cycle_validation": [3], "cycle_test": [4,5,6],
+    "prepared_active": {"train":[3217],"validation":[3218],"test":[3219]},
+    "prepared_quiet": {"train":[3212],"validation":[3213],"test":[3214]}
+  },
+  "families": ["weighted_maxcut","dense_glass","sparse_glass"],
+  "energy_scales": [0.01,0.03,0.1,0.3,1,3],
+  "train_per_family": 6,
+  "test_per_family": 16,
+  "train_starts": 32,
+  "test_starts": 64,
+  "train_problem_seed": 5110100,
+  "test_problem_seed": 6110100,
+  "shared_gain_grid": [0.125,0.25,0.5,1,2,4],
+  "software_gain_grid": [0.00390625,0.015625,0.0625,0.25,1,4,16,64],
+  "mapping": "theta=2*g*abs(residual_uA)/one_shared_training_reference; no per-record amplitude normalization. No restart in main attribution test.",
+  "selection": "Choose one shared gain by the validation globally fixed best mode. Freeze scale-only selector, family+scale selector, family-only selector, and best fixed mode using mean normalized best energy gap on validation sources and train problems, before new test problems are generated.",
+  "sweep_voltages": [-0.5,-0.75,-1,-1.25,-1.5,-1.75,-2],
+  "sweep_windows_s": {"train":[10,140],"validation":[170,300],"test":[380,510]},
+  "bootstrap_repetitions": 4000,
+  "notes": ["Global positive energy scaling does not change the combinatorial optimum; it tests signal-to-energy matching only.","Different sampling runs are averaged into 0.25 s bins; original instrument bandwidth differences remain.","Source records are reused across problems and do not create independent physical cycles.","Swept voltage levels have only one record each; temporal splits are weaker than independent programming repeats."]
+}

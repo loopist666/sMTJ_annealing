@@ -1,0 +1,9 @@
+mode,record,read_time_s,read_power_set_mW,read_only_set_J,preparation_record,preparation_set_J,preparation_s,scope
+cycle_positive,160R4C51V4,128.0,26.6445685983993,3.4105047805951103,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+cycle_positive,160R4C51V5,128.0,25.835532748785102,3.306948191844493,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+cycle_positive,160R4C51V6,128.0,29.3444120504248,3.7560847424543744,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+cycle_negative,160R4C5-1V4,128.0,17.0849953957188,2.1868794106520064,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+cycle_negative,160R4C5-1V5,128.0,15.957218767681,2.042524002263168,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+cycle_negative,160R4C5-1V6,128.0,17.830316357028,2.282280493699584,,,,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+prepared_quiet,Run3214,128.0,50.247452330465094,6.4316738982995325,Run3210,2.330911671862788,17.83916279301051,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."
+prepared_active,Run3219,128.0,29.746785803421602,3.807588582837965,Run3215,2.1211872632814925,17.84355928748842,"128 s read-only proxy from test-window mean current; cycle history/preparation cost unknown, not zero. V is programmed."

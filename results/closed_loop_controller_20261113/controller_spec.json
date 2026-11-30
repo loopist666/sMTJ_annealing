@@ -1,0 +1,78 @@
+{
+  "schema_version": "design-0.1",
+  "status": "proposed_architecture_not_an_instrument_driver",
+  "date": "2026-11-13",
+  "live_output_enabled": false,
+  "device_identity": {
+    "main": "R4C4_R4C5_same_device",
+    "aliases": ["R4C4", "R4C5"],
+    "Light": "separate_device_requires_own_calibration"
+  },
+  "physical_qualification": {
+    "instrument_models": null,
+    "actual_terminal_voltage_measurement": null,
+    "hard_current_limit_A": null,
+    "hard_voltage_range_V": null,
+    "temperature_limit_C": null,
+    "validated_reference_history": null,
+    "qualified_protocols": [],
+    "candidate_history_only": [
+      {"preparation_voltage_set_V": 1.5, "read_voltage_set_V": -1.0},
+      {"preparation_voltage_set_V": -1.5, "read_voltage_set_V": -1.0}
+    ],
+    "warning": "Historical candidates are not independently qualified repeatable protocols. Duration and full prior history must be identified before execution."
+  },
+  "objective": {
+    "primary": "best_feasible_objective_at_fixed_total_wall_time_and_energy_budget",
+    "wall_time_budget_s": null,
+    "system_energy_budget_J": null,
+    "target_objective_if_defined": null,
+    "include_preparation_settling_calibration_exploration_and_computation": true,
+    "ground_truth_optimum_available_only_for_designated_training_and_benchmark_problems": true
+  },
+  "controller": {
+    "version_1": "discrete_qualified_modes_plus_causal_software_feedback",
+    "later_extension": "state_conditioned_cost_and_constraint_aware_bayesian_optimization",
+    "software_actions": ["hold", "change_gain", "change_restart_policy", "reassign_replica"],
+    "physical_actions": ["hold", "execute_qualified_complete_protocol"],
+    "respect_remaining_budget_before_switch": true,
+    "archive_best_solution_after_every_accepted_update": true,
+    "never_use_future_samples_to_choose_current_parameters": true,
+    "freeze_policy_and_update_rules_for_prospective_evaluation": true
+  },
+  "block_required_fields": [
+    "source_block_id", "device_id", "session_id", "preparation_id", "hardware_timestamp",
+    "pc_monotonic_timestamp", "calibration_version", "filter_version", "sample_rate_Hz",
+    "actual_voltage_V", "current_A", "set_voltage_V", "compliance_flags", "clip_flags",
+    "missing_sample_flags", "protocol_id", "previous_protocol_id", "mode_age_s",
+    "recovery_boundary", "recovery_duration_s"
+  ],
+  "causal_features": [
+    "mean_current_A", "mean_voltage_V", "drift_A_per_s", "residual_std_A",
+    "residual_MAD_A", "residual_quantiles_A", "tail_probability", "autocorrelation",
+    "event_rate_with_threshold_and_filter_id", "dwell_time_with_censoring",
+    "noise_floor_A", "cross_channel_correlation", "uncertainty_and_observation_length"
+  ],
+  "solver_log_required_fields": [
+    "problem_id", "problem_hash", "solver_version", "policy_version", "source_block_ids",
+    "initialization_seed", "proposal_seed", "best_objective", "feasible", "gain",
+    "stagnation_s", "uphill_acceptance", "replica_diversity", "wall_time_s",
+    "dut_net_energy_J", "system_energy_J", "energy_measurement_boundary",
+    "termination_reason", "failure_or_censoring_status"
+  ],
+  "benchmarks": [
+    "tuned_software_only",
+    "fixed_physical_fixed_software",
+    "fixed_physical_adaptive_software",
+    "adaptive_physical_adaptive_software"
+  ],
+  "evaluation": {
+    "new_physical_preparations_required": true,
+    "new_problem_instances_required": true,
+    "cluster_reused_traces_by_physical_preparation": true,
+    "include_failed_and_zero_event_runs": true,
+    "report_cold_start_and_amortized_cost": true,
+    "independent_devices_not_established_by_R4C4_R4C5_aliases": true,
+    "entropy_qualification_separate_from_solver_optimization": true
+  }
+}

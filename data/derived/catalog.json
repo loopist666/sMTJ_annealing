@@ -1,0 +1,26 @@
+[
+  {
+    "path": "data/derived/r4c4_r4c5_config_transfer_20261101.zip",
+    "sha256": "1601eacfbe37603adfd8c09fc31c241e668e2e9b1ca60cdbdbf9f0d91839427c",
+    "members": 72,
+    "bytes": 13775671
+  },
+  {
+    "path": "data/derived/r4c4_model_search_20261101.zip",
+    "sha256": "63f552418486027d356f0ff016ba55cce55c2bea758e65eda63a8d22760c5303",
+    "members": 82,
+    "bytes": 4885063
+  },
+  {
+    "path": "data/derived/r4c4_tail_burst_multitask_20261105.zip",
+    "sha256": "b92d1f35265f6f4ec16415f1429553a17485570d6ff01039ff659ed2d1151301",
+    "members": 50,
+    "bytes": 10537925
+  },
+  {
+    "path": "data/derived/msee_model_ising_20261031.zip",
+    "sha256": "9791992e669c4a6f1a57718de3aed32db0548236b3797cc8f75f25bfa318ba6b",
+    "members": 50,
+    "bytes": 4986269
+  }
+]

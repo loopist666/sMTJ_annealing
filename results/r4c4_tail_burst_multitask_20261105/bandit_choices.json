@@ -1,0 +1,778 @@
+{
+  "stationary_gap0.1": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06196289062500037
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07037760416666715
+    },
+    "cycle_positive/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06822916666666712
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06627604166666709
+    },
+    "cycle_negative/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06322428385416705
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.3,
+      "alpha": 0.05,
+      "validation": 0.07241210937500049
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06587727864583375
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.058194986979166974
+    },
+    "prepared_quiet/raw": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.07126464843750048
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06930338541666713
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.06834309895833378
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.06415201822916705
+    },
+    "prepared_active/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07062174479166715
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06624348958333375
+    },
+    "prepared_active/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.060449218750000346
+    },
+    "prepared_active/iaaft": {
+      "q": 0.3,
+      "alpha": 0.05,
+      "validation": 0.06691894531250042
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06704915364583376
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06037597656250034
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.06779785156250044
+    }
+  },
+  "stationary_gap0.3": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.057275390625
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.049951171875
+    },
+    "cycle_positive/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.048559570312500015
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05476074218749999
+    },
+    "cycle_negative/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.04257812500000002
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05122070312500001
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.052832031250000015
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.056811523437500004
+    },
+    "prepared_quiet/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05056152343750001
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.04724121093750001
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.056445312499999976
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05039062500000002
+    },
+    "prepared_active/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.04533691406250004
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05610351562499997
+    },
+    "prepared_active/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05539550781249999
+    },
+    "prepared_active/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.04565429687500003
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.05056152343750001
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.055688476562500026
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.08652343749999986
+    }
+  },
+  "switch128_gap0.1": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07064615885416714
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07307942708333384
+    },
+    "cycle_positive/block16": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.07230631510416717
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07300618489583384
+    },
+    "cycle_negative/raw": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.07629394531250056
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07285970052083383
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.06966959635416713
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.0764241536458339
+    },
+    "prepared_quiet/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07569173177083388
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07453613281250053
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.0745035807291672
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07251790364583384
+    },
+    "prepared_active/raw": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.07771809895833391
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.07341308593750051
+    },
+    "prepared_active/block16": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.07260742187500051
+    },
+    "prepared_active/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07487792968750055
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07530924479166722
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.07399902343750052
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.07915039062500061
+    }
+  },
+  "switch128_gap0.3": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.1460693359374993
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15461425781249924
+    },
+    "cycle_positive/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15498046874999924
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15146484374999925
+    },
+    "cycle_negative/raw": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.16342773437499913
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15268554687499925
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15729980468749918
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15444335937499923
+    },
+    "prepared_quiet/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.1464355468749993
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.16044921874999915
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.1482666015624993
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.14982910156249932
+    },
+    "prepared_active/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15415039062499922
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.15883789062499926
+    },
+    "prepared_active/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.15539550781249922
+    },
+    "prepared_active/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.16083984374999916
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.1580078124999992
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.16103515624999917
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.16391601562499913
+    }
+  },
+  "switch32_gap0.1": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.083455403645834
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.3,
+      "alpha": 0.2,
+      "validation": 0.08362630208333399
+    },
+    "cycle_positive/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.08218587239583397
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.3,
+      "alpha": 0.05,
+      "validation": 0.083870442708334
+    },
+    "cycle_negative/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.08315429687500066
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.08274739583333399
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.08379720052083399
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.08387044270833399
+    },
+    "prepared_quiet/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.08339029947916732
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.08340657552083401
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.08315429687500066
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.083821614583334
+    },
+    "prepared_active/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.0819986979166673
+    },
+    "prepared_active/shuffle": {
+      "q": 0.3,
+      "alpha": 0.2,
+      "validation": 0.08338216145833399
+    },
+    "prepared_active/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.08279622395833398
+    },
+    "prepared_active/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.08231608072916731
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.0819986979166673
+    },
+    "software/regular": {
+      "q": 0.15,
+      "alpha": 0.05,
+      "validation": 0.08342285156250066
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.08295898437500066
+    }
+  },
+  "switch32_gap0.3": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.23156738281249858
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22280273437499856
+    },
+    "cycle_positive/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22644042968749867
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.2245361328124986
+    },
+    "cycle_negative/raw": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.23054199218749868
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.22338867187499858
+    },
+    "cycle_negative/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22436523437499858
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.3,
+      "alpha": 0.2,
+      "validation": 0.22668457031249858
+    },
+    "prepared_quiet/raw": {
+      "q": 0.3,
+      "alpha": 0.2,
+      "validation": 0.22946777343749855
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.22480468749999857
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.22678222656249858
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22995605468749855
+    },
+    "prepared_active/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.22827148437499858
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.22504882812499863
+    },
+    "prepared_active/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22158203124999865
+    },
+    "prepared_active/iaaft": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.2231201171874986
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.22233886718749862
+    },
+    "software/regular": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.22568359374999858
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 0.995,
+      "validation": 0.21882324218749863
+    }
+  },
+  "drift_gap0.1": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.0430343002927611
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.03926864277319337
+    },
+    "cycle_positive/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.04193348205906239
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.0430745254378015
+    },
+    "cycle_negative/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.041933306587430795
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.04171249404553095
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.04072197178987172
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.04210861135714697
+    },
+    "prepared_quiet/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.041579684319017186
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.041721449085799917
+    },
+    "prepared_quiet/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.042714397926902216
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.04171732490170534
+    },
+    "prepared_active/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.040173805542320584
+    },
+    "prepared_active/shuffle": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.04284154749630951
+    },
+    "prepared_active/block16": {
+      "q": 0.05,
+      "alpha": 0.05,
+      "validation": 0.0422037225639701
+    },
+    "prepared_active/iaaft": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.041800936608880145
+    },
+    "software/normal": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.04257742416391915
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.04134078252195475
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.04251429402942147
+    }
+  },
+  "drift_gap0.3": {
+    "cycle_positive/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09622540152641741
+    },
+    "cycle_positive/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09522803076702281
+    },
+    "cycle_positive/block16": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.10007064748450757
+    },
+    "cycle_positive/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09926533757666473
+    },
+    "cycle_negative/raw": {
+      "q": 0.15,
+      "alpha": 0.2,
+      "validation": 0.10581057398897532
+    },
+    "cycle_negative/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09525014246157737
+    },
+    "cycle_negative/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09379087582470393
+    },
+    "cycle_negative/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09273270597052992
+    },
+    "prepared_quiet/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.1004678384250214
+    },
+    "prepared_quiet/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.0893916113603244
+    },
+    "prepared_quiet/block16": {
+      "q": 0.3,
+      "alpha": 0.2,
+      "validation": 0.10229052377932175
+    },
+    "prepared_quiet/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09985598774297433
+    },
+    "prepared_active/raw": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09614930121706407
+    },
+    "prepared_active/shuffle": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09412703108890619
+    },
+    "prepared_active/block16": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09636337482234754
+    },
+    "prepared_active/iaaft": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.0906003540566349
+    },
+    "software/normal": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09207163028012744
+    },
+    "software/regular": {
+      "q": 0.05,
+      "alpha": 0.2,
+      "validation": 0.09480269228301545
+    },
+    "software/ducb": {
+      "q": 0,
+      "alpha": 1.0,
+      "validation": 0.09853365112997425
+    }
+  }
+}

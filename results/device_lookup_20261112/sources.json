@@ -1,0 +1,50 @@
+[
+  {
+    "path": "data/raw/r4c5/-0.25V IT/Custom Test_2#1.xlsx",
+    "sha256": "9c0971ceecdd7c214395c6030a007feaeed12004ba0ce7a13421a54fed07a909"
+  },
+  {
+    "path": "data/raw/r4c5/0.01~2V IT/Custom Test_2#1.xlsx",
+    "sha256": "09a82dceb41a6ebb993dcd26c44f8fdc17fb29706145d60091e711fc5d58701d"
+  },
+  {
+    "path": "data/raw/r4c5/IT 1-1V CYCLE/Custom Test_2#1.xlsx",
+    "sha256": "06e4ad4d7235c61fdb81931c3eed8901cf034a696025e5cbb03d81abe0360c8f"
+  },
+  {
+    "path": "data/raw/r4c5/IV BIPOLAR/Custom Test_1#1.xlsx",
+    "sha256": "93ed5389cdac82657d1bcb6032d9d6408947319b149dad2e1a6dfa4a73cc69a7"
+  },
+  {
+    "path": "data/raw/r4c5/fast -1v/Custom Test_2#1.xlsx",
+    "sha256": "5224dc5c4f4e491aee94a5ef4940597389c980a701cad5df4508802e8122e842"
+  },
+  {
+    "path": "data/raw/r4c4/-1to1_test1/Custom Test_2#1.xlsx",
+    "sha256": "c703b6c3eb221a8fa8ecee8412d28d81fd05704572d9070963918ec3e7ed1a1e"
+  },
+  {
+    "path": "data/raw/r4c4/-1to1_test2/Custom Test_2#1.xlsx",
+    "sha256": "3ad76eb259d52283624344d48d67ae28948050ddcf7f88556950e04ee54f6fa2"
+  },
+  {
+    "path": "data/raw/r4c4/-1to1_test3/Custom Test_2#1.xlsx",
+    "sha256": "73f59e40ae4f46b32c021ab855e8e66658359710c8132fae9c84a72b8fbef084"
+  },
+  {
+    "path": "data/raw/r4c4/Light/Custom Test_2#1.xlsx",
+    "sha256": "84a475ade94eae785ca3e509800585cbe0eb9276a15093a764b928ca0c369685"
+  },
+  {
+    "path": "data/raw/msee_1029/+-1v&-1.5v/Custom Test_2#1.xlsx",
+    "sha256": "66d3e7d65dd07d5e325662b948a8d913d4dbf5db97005f90bdc40e13526897ab"
+  },
+  {
+    "path": "data/raw/msee_1029/+1.5to-1v&-1.5to-1v/Custom Test_2#1.xlsx",
+    "sha256": "ef92276655080e29e10620f4d9d2baf55a00f3a64fd268db9d2a8723f67fd9f4"
+  },
+  {
+    "path": "data/raw/msee_1029/+2to-1v&-2to-1v/Custom Test_2#1.xlsx",
+    "sha256": "2f829ce80a38e67d9c7146e0139b7673ece8cde520870b9dc10c7aea0399be78"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "Post-main-results exploratory sensitivity, not independent confirmation",
+  "change": "Add reversal and one random circular shift per technical instance. Preserve values and circular PSD. No gain or exploration budget tuning.",
+  "seed": 510620,
+  "additional_diagnostics": [
+    "After main scores: original versus clipped marginal x original versus shuffled order, same frozen raw gain. No follow-up retuning.",
+    "After factorial interpretation: sign reversal preserves RMS, absolute tails and spectrum; direct clipping without rescaling tests effect of extreme samples separately from re-normalization. Exploratory, no new confirmation data."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "observable_event_threshold_uA": 15.37624111042755,
+  "active_training_rate_Hz": 6.262315767597121,
+  "shifted_geometric_success_probability": 0.288809946714032,
+  "gamma_shape": 2.0626640908508334,
+  "gamma_scale_in_samples": 1.8467750670205092,
+  "gamma_scale_s": 0.0660387782221375,
+  "fitting": "Uses complete intervals within each record, not crossing gaps; initial/final censored waits excluded. Counts and rates reported separately. Interval NLL is not comparable with sample NLL.",
+  "quiet": "Only one above-threshold event in all quiet training records; insufficient complete intervals for a quiet waiting-time law."
+}

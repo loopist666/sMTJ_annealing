@@ -1,0 +1,36 @@
+{
+  "source": "data/raw/nist_legacy/custom_test_2.xlsx",
+  "source_sha256": "5c08e46af4e55d3ce588de1c4cb38a2db004e6e9183f89e623324bc96aa21683",
+  "tool": "tmp/nist90b/cpp/ea_non_iid",
+  "tool_sha256": "1f81bd3540f86ed4b6a3afeb030080ff5d1a578249fc34158594f94f6320530e",
+  "collection_order": [
+    "160-R6C6-0.01v-1",
+    "160-R6C6-0.01v-2",
+    "160-R6C6-0.01v-3",
+    "160-R6C6-0.01v-4",
+    "160-R6C6-0.01v-5",
+    "160-R6C6-0.01v-6",
+    "160-R6C6-0.01v-7",
+    "160-R6C6-0.01v-8"
+  ],
+  "calibration": "run 1 indices 0..1023 only",
+  "assessment_samples": 31744,
+  "per_run_assessment_samples": [
+    3072,
+    4096,
+    4096,
+    4096,
+    4096,
+    4096,
+    4096,
+    4096
+  ],
+  "observed_current_range_nA": [
+    -2.4711965807000498,
+    130.914415308325
+  ],
+  "median_step_s": 0.06253051757798289,
+  "observed_active_seconds": 1983.5390735268593,
+  "boundary_policy": "Tool pooled input includes seven joins; diagnostics omit boundary transitions. No cross-boundary differences computed.",
+  "caution": "Short-record estimates are not SP800-90B validation or a DRBG seed entropy claim. The instrument is not the proposed readout circuit."
+}

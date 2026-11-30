@@ -1,0 +1,13 @@
+energy_scale,contrast,difference,ci_low,ci_high,graph_clusters,inference
+0.01,quiet_minus_active,0.306640625,0.2692057291666667,0.3453776041666667,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.01,interaction_vs_scale_0.01,0.0,0.0,0.0,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.03,quiet_minus_active,0.17643229166666666,0.13378092447916667,0.21940104166666666,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.03,interaction_vs_scale_0.01,-0.13020833333333334,-0.18360188802083333,-0.07941894531249996,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.1,quiet_minus_active,-0.19889322916666666,-0.22819010416666666,-0.1712158203125,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.1,interaction_vs_scale_0.01,-0.5055338541666666,-0.5628255208333334,-0.4492106119791666,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.3,quiet_minus_active,-0.19401041666666666,-0.22819010416666666,-0.1627522786458333,48,Conditional on reused physical records; exploratory unadjusted intervals.
+0.3,interaction_vs_scale_0.01,-0.5006510416666666,-0.5595703125,-0.44367675781249993,48,Conditional on reused physical records; exploratory unadjusted intervals.
+1.0,quiet_minus_active,-0.0830078125,-0.1051513671875,-0.06315104166666667,48,Conditional on reused physical records; exploratory unadjusted intervals.
+1.0,interaction_vs_scale_0.01,-0.3896484375,-0.4384847005208333,-0.3414713541666667,48,Conditional on reused physical records; exploratory unadjusted intervals.
+3.0,quiet_minus_active,-0.0234375,-0.030924479166666668,-0.015950520833333332,48,Conditional on reused physical records; exploratory unadjusted intervals.
+3.0,interaction_vs_scale_0.01,-0.330078125,-0.3694661458333333,-0.2906901041666667,48,Conditional on reused physical records; exploratory unadjusted intervals.

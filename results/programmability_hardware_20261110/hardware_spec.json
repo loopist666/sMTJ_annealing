@@ -1,0 +1,45 @@
+{
+  "status": "proposed architecture; no physical instrument connected",
+  "canonical_device": "R4C4_R4C5_same_device",
+  "source_measurement_date": "2026-10-29",
+  "optimization_priority": "measurement fidelity and observable functional operation",
+  "bias": {
+    "read_voltage_V": -1.0,
+    "candidate_preparation_voltage_V": [1.5, -1.5],
+    "historically_observed_preparation_duration_s": 18,
+    "maximum_prior_compliance_A": 0.105,
+    "actual_DUT_voltage_monitor_required": true,
+    "remote_sense": "Kelvin at DUT, separately validate loop stability"
+  },
+  "readout": {
+    "candidate_shunt_ohm": 1,
+    "dc_voltage_gain": 10,
+    "ac_transimpedance_ohm": {"quiet": 10000, "active": 1000},
+    "causal_baseline_tau_s_for_replay": 2,
+    "precision_DAQ_nominal_bits_candidate": 24,
+    "modeled_comparator_monitor_ADC_bits": 16,
+    "modeled_bipolar_ADC_span_V": 5,
+    "proposed_initial_acquisition_Hz": [1000, 10000],
+    "existing_data_rate_Hz": 27.97,
+    "input_referred_integrated_noise_target_A": 5e-7,
+    "noise_target_note": "engineering target, not measured specification",
+    "analog_bandwidth": "must be measured; do not infer from proposed ADC sample rate"
+  },
+  "probability_controller": {
+    "past_sample_window": 512,
+    "threshold_update_interval_samples": 8,
+    "selection": "minimum mean probability error on Run3213 and Run3218",
+    "test_records": ["Run3214", "Run3219"],
+    "probability_targets": [0.1, 0.25, 0.5, 0.75, 0.9],
+    "raw_monitor_for_calibration": "pre-task-input noise signal",
+    "iid_certified": false
+  },
+  "states": ["PREPARE", "SETTLE", "CALIBRATE", "RUN", "RECALIBRATE", "FAULT"],
+  "sample_valid_requirements": [
+    "fresh sample, no FIFO duplication",
+    "actual DUT voltage within qualified range",
+    "no compliance or ADC/analog saturation",
+    "gain and filter settled",
+    "calibration current and task-specific correlation criterion satisfied"
+  ]
+}

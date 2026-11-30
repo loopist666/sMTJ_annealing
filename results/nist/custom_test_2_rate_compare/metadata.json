@@ -1,0 +1,121 @@
+{
+  "source_sha256": "5c08e46af4e55d3ce588de1c4cb38a2db004e6e9183f89e623324bc96aa21683",
+  "nist_executable_sha256": "1f81bd3540f86ed4b6a3afeb030080ff5d1a578249fc34158594f94f6320530e",
+  "nist_version": "noniid 1.1.8",
+  "chronological_order": [
+    "160-R6C6-0.01v-1",
+    "160-R6C6-0.01v-2",
+    "160-R6C6-0.01v-3",
+    "160-R6C6-0.01v-4",
+    "160-R6C6-0.01v-5",
+    "160-R6C6-0.01v-6",
+    "160-R6C6-0.01v-7",
+    "160-R6C6-0.01v-8"
+  ],
+  "settings": {
+    "8": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 17:19:15",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "7": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 17:14:40",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "6": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 17:09:56",
+      "Execution Time": "00:00:04:19",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "5": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 17:04:47",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "4": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 17:00:16",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "3": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 16:55:36",
+      "Execution Time": "00:00:04:21",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "2": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 16:51:04",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    },
+    "1": {
+      "Test Name": "Custom Test_2#1@1",
+      "Mode": "Sampling",
+      "Speed": "Normal",
+      "Interval": "0.01",
+      "Last Executed": "06/25/2026 16:46:16",
+      "Execution Time": "00:00:04:20",
+      "Bias": "0 | 0.01",
+      "Number of Points": "4096",
+      "Current Range": "Limited Auto=1uA"
+    }
+  },
+  "observed_median_dt_s": 0.06253051757798289,
+  "observed_rate_Hz": 15.992191312871874,
+  "calibration": "First 1024 raw current samples of run 1; first-difference quantile thresholds frozen for every rate",
+  "scope_full_raw_samples": 32768,
+  "scope_heldout_raw_samples": 31744,
+  "boundary_policy": "Raw current rows concatenate in time order; decimation and first differences reset at each run boundary",
+  "unobserved_boundary_current_jump_nA": [
+    -7.325441586658599,
+    6.107505612362802,
+    -0.8353602254373982,
+    -2.376879137955303,
+    -2.4419186672730047,
+    -43.0416164931558,
+    -0.2810160992793945
+  ],
+  "limitation": "All 90B tool calls have <1,000,000 samples and do not constitute source validation"
+}
